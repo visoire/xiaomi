@@ -113,7 +113,7 @@ xiaomi/
 │   └── patch.php               # Web patcher endpoint
 │
 ├── mcu/                        # Firmware metadata & binary catalog
-│   ├── fw/data.json            # Central registry of 70+ scooter models & checksums
+│   ├── fw/data.json            # Central registry of 90+ scooter models & checksums
 │   ├── fetch_info.php          # Firmware information API endpoint
 │   └── version_check.php       # Update validation
 │
@@ -168,9 +168,22 @@ Runs entirely inside client browsers via Web Serial API:
 | **Xiaomi Scooter 6** | LEQI | Julet 5-Pin M8 Male | Web Serial / Python | ⚠️ Experimental |
 | **Xiaomi Scooter 6 Lite** | LEQI | Julet 5-Pin M8 Male | Web Serial / Python | ⚠️ Experimental |
 | **Xiaomi Scooter 6 Pro** | LEQI | Julet 5-Pin M8 Male | Web Serial / Python | ⚠️ Experimental |
+| **Xiaomi Scooter 6 Ultra** | LEQI | SWD pads on controller board | ST-Link (SWD) + BWPatcher | ⚠️ Community release (32 km/h, 1 km/h start, overspeed brake off) |
 | **Xiaomi Scooter 42 / 43 (Navee)** | Brightway/Navee | Julet 5-Pin M7 Male | Web Serial / Python | ✅ Verified (Error 43 Fix) |
 | **Xiaomi Scooter 4 Pro (1st Gen)** | Ninebot | Dash / ST-Link | NGFW Patcher | ✅ CFW Supported |
 | **Xiaomi 4 Lite (2nd Gen)** | LEQI | Julet 5-Pin M8 | Setup script / ST-Link | ⚠️ Advanced |
+
+
+### Xiaomi 6 Ultra via ST-Link (community release)
+
+Black Friday 2026 community release by ScooterTeam: 32 km/h, 1 km/h start speed, overspeed brake disabled. The 6 Ultra is not flashed over UART.
+
+1. Connect an ST-Link (SWD) to the pins labeled on the controller board (try 3.3V if 5V does not connect).
+2. Dump the full LKS32MC07x flash with the [ST-Link LKS32 guide](https://github.com/dnandha/stlink-lks32). Keep the dump as backup.
+3. Patch the dump with BWPatcher.
+4. Flash the patched file back the same way.
+
+Reported by testers: the 6 Ultra has no read protection. A read protection on 6 Pro and 6 Max was reported with openocd but is not proven, both stay unsupported. Not proven (caution): a user reports pyOCD errors `Get IDCODE error` and `Target not detected` on a 6 Ultra, the cause is unconfirmed. The web patcher of this repository has no 6 Ultra model yet. Details: Hardware Guide, tab "6 Ultra (ST-Link)".
 
 ---
 

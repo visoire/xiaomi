@@ -90,7 +90,7 @@ $T = [
         'filter_protocol' => 'Protocol',
         'gen6_testing_warn' => 'Experimental support for Mi 6 & Mi 6 Lite added to bw patcher. Same procedure as 5 Elite (M8 connector). Testers welcome!',
         'mi4_err43_hint' => 'Display shows Error 43 after flashing? Your scooter is a Scooter 42 / 43 variant (DE version or BMS 0111). Select "Xiaomi Electric Scooter 42" or "43" instead of "Scooter 4".',
-        'gen6_unsupported_warn' => '6 Pro / 6 Max / 6 Ultra are currently not supported for flashing or patching.',
+        'gen6_unsupported_warn' => '6 Pro / 6 Max are currently not supported for flashing or patching. 6 Ultra is not flashed over UART: see the 6 Ultra (ST-Link) tab in the Hardware Guide.',
         'experimental_badge' => 'Experimental',
     ],
     'de' => [
@@ -161,7 +161,7 @@ $T = [
         'filter_protocol' => 'Protokoll',
         'gen6_testing_warn' => 'Experimenteller Support für Mi 6 & Mi 6 Lite im bw patcher hinzugefügt. Gleiches Verfahren wie 5 Elite (M8-Stecker). Tester willkommen!',
         'mi4_err43_hint' => 'Fehler 43 nach dem Flashen? Dein Roller ist eine Scooter-42/43-Variante (DE-Version oder BMS 0111). Wähle "Xiaomi Electric Scooter 42" oder "43" statt "Scooter 4".',
-        'gen6_unsupported_warn' => '6 Pro / 6 Max / 6 Ultra werden derzeit nicht zum Flashen oder Patchen unterstützt.',
+        'gen6_unsupported_warn' => '6 Pro / 6 Max werden derzeit nicht zum Flashen oder Patchen unterstützt. 6 Ultra wird nicht per UART geflasht: siehe Tab 6 Ultra (ST-Link) im Hardware-Guide.',
         'experimental_badge' => 'Experimentell',
     ],
     'pl' => [
@@ -232,7 +232,7 @@ $T = [
         'filter_protocol' => 'Protokół',
         'gen6_testing_warn' => 'Dodano eksperymentalną obsługę dla Mi 6 i Mi 6 Lite w bw patcherze. Taka sama procedura jak w 5 Elite (złącze M8). Testerzy mile widziani!',
         'mi4_err43_hint' => 'Błąd 43 po flashowaniu? Twoja hulajnoga to wariant Scooter 42 / 43 (wersja DE lub BMS 0111). Wybierz "Xiaomi Electric Scooter 42" lub "43" zamiast "Scooter 4".',
-        'gen6_unsupported_warn' => '6 Pro / 6 Max / 6 Ultra nie są obecnie obsługiwane do flashowania ani patchowania.',
+        'gen6_unsupported_warn' => '6 Pro / 6 Max nie są obecnie obsługiwane do flashowania ani patchowania. 6 Ultra nie jest wgrywany przez UART: zobacz zakładkę 6 Ultra (ST-Link) w przewodniku sprzętowym.',
         'experimental_badge' => 'Eksperymentalny',
     ],
 ];

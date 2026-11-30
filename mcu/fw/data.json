@@ -4,13 +4,13 @@
       "imageMin": "https://cdn.awsde0-fusion.fds.api.mi-img.com/iotweb-product-center/developer_1625653273956_4ujT51DEJUVlkFZ6MiMzqoLOTj9tr1Kw.png?GalaxyAccessKeyId=AKVGLQWBOVIRQ3XLEW&Expires=9223372036854775807&Signature=BH3SnXBvgUtDoFyzas4r4EKl3aI="
     },
     "firmware": {
-      "changeLog": "\u00b7 Fix known issues\n\u00b7 Optimize user experience",
+      "changeLog": "· Fix known issues\n· Optimize user experience",
       "diff_md5": "",
       "diff_safe_url": "",
       "diff_url": "",
       "force": false,
-      "fw_change_log": "\u00b7 Fix known issues",
-      "mcu_change_log": "\u00b7 Optimize user experience",
+      "fw_change_log": "· Fix known issues",
+      "mcu_change_log": "· Optimize user experience",
       "mcu_md5": "566f29df36d907308cc8968b8180de57",
       "mcu_safe_url": "https://fk-res-abroad-cdn.home.mi.com/default/566f29df36d907308cc8968b8180de57_mcu_dreame.scooter.epro.bin?GalaxyAccessKeyId=5721718224520&Expires=1793030414189&Signature=n+6V0h6lOQ/3QVJ25SEYeLCtelY=",
       "mcu_version": "0216",
@@ -56,13 +56,13 @@
       "imageMin": "https://cdn.awsde0-fusion.fds.api.mi-img.com/iotweb-product-center/developer_1646359873864_VnPGVOZM1R5HBibe6rdPhsQnFTNxlaRc.png?GalaxyAccessKeyId=AKVGLQWBOVIRQ3XLEW&Expires=9223372036854775807&Signature=R1oIESE3p6S3QrmLTBs1tbXERts="
     },
     "firmware": {
-      "changeLog": "\u00b7 Fix known issues\n\u00b7 Optimize user experience",
+      "changeLog": "· Fix known issues\n· Optimize user experience",
       "diff_md5": "",
       "diff_safe_url": "",
       "diff_url": "",
       "force": false,
-      "fw_change_log": "\u00b7 Fix known issues",
-      "mcu_change_log": "\u00b7 Optimize user experience",
+      "fw_change_log": "· Fix known issues",
+      "mcu_change_log": "· Optimize user experience",
       "mcu_md5": "083efd3080a972f2277705bcbd49912a",
       "mcu_safe_url": "https://fk-res-abroad-cdn.home.mi.com/default/083efd3080a972f2277705bcbd49912a_mcu_dreame.scooter.p2301.bin?GalaxyAccessKeyId=5721718224520&Expires=1793030413967&Signature=B/+y85myO13E4gCSvJn1uypBAkU=",
       "mcu_version": "0017",
@@ -108,13 +108,13 @@
       "imageMin": "https://cdn.awsde0-fusion.fds.api.mi-img.com/iotweb-product-center/developer_1646359890594_RN0T9ew846xqOnlcPTQrh5LsP1UcJ2Fs.png?GalaxyAccessKeyId=AKVGLQWBOVIRQ3XLEW&Expires=9223372036854775807&Signature=FezwqpZScrZrs+bjoEVx5mhDSyE="
     },
     "firmware": {
-      "changeLog": "0017\n\u00b7 Optimize user experience",
+      "changeLog": "0017\n· Optimize user experience",
       "diff_md5": "",
       "diff_safe_url": "",
       "diff_url": "",
       "force": false,
       "fw_change_log": "0017",
-      "mcu_change_log": "\u00b7 Optimize user experience",
+      "mcu_change_log": "· Optimize user experience",
       "mcu_md5": "ada2fc4bdfc90b1e1e3562f0e0a453c7",
       "mcu_safe_url": "https://fk-res-abroad-cdn.home.mi.com/default/ada2fc4bdfc90b1e1e3562f0e0a453c7_mcu_dreame.scooter.t2201.bin?GalaxyAccessKeyId=5721718224520&Expires=1793030414176&Signature=QWDQylEApP4DGgs4BWqlaqf+i7A=",
       "mcu_version": "0013",
@@ -134,12 +134,12 @@
       "imageMin": "https://cdn.awsde0-fusion.fds.api.mi-img.com/iotweb-product-center/developer_1768793314444_syQPFHO8APX51ts1ocdqw5GQkqtpfvY2.png?GalaxyAccessKeyId=AKVGLQWBOVIRQ3XLEW&Expires=9223372036854775807&Signature=GZKjFjcU5ZUdJS7jnT3SfqllBBo="
     },
     "firmware": {
-      "changeLog": "\u00b7 Fix known issues\n0015",
+      "changeLog": "· Fix known issues\n0015",
       "diff_md5": "",
       "diff_safe_url": "",
       "diff_url": "",
       "force": false,
-      "fw_change_log": "\u00b7 Fix known issues",
+      "fw_change_log": "· Fix known issues",
       "mcu_change_log": "0015",
       "mcu_md5": "6b9eae190003638289385870b946fc23",
       "mcu_safe_url": "https://fk-res-abroad-cdn.home.mi.com/default/6b9eae190003638289385870b946fc23_mcu_navee1.scooter.t2208.bin?GalaxyAccessKeyId=5721718224520&Expires=1803398401977&Signature=Ozk/NTm7ZP49PNvDuQFkZxPMYwQ=",
@@ -238,12 +238,12 @@
       "imageMin": "https://cdn.awsde0-fusion.fds.api.mi-img.com/iotweb-product-center/developer_1671155129331_iB39KNc9y2qAGC1Yk4QuqElQLMMc1zoB.png?GalaxyAccessKeyId=AKVGLQWBOVIRQ3XLEW&Expires=9223372036854775807&Signature=pMf63r9vv/dpL9GMSgipPvn6Jbo="
     },
     "firmware": {
-      "changeLog": "\u00b7 Fix known issues\n0010",
+      "changeLog": "· Fix known issues\n0010",
       "diff_md5": "",
       "diff_safe_url": "",
       "diff_url": "",
       "force": false,
-      "fw_change_log": "\u00b7 Fix known issues",
+      "fw_change_log": "· Fix known issues",
       "mcu_change_log": "0010",
       "mcu_md5": "f8f7593f9b88908eddef0e3e2e077831",
       "mcu_safe_url": "https://fk-res-abroad-cdn.home.mi.com/default/f8f7593f9b88908eddef0e3e2e077831_mcu_navee1.scooter.t2210g.bin?GalaxyAccessKeyId=5721718224520&Expires=1797436802089&Signature=U2QPsikW7HdQ/GeXhe1zmAuFnRo=",
@@ -264,12 +264,12 @@
       "imageMin": "https://cdn.awsde0-fusion.fds.api.mi-img.com/iotweb-product-center/developer_1676540706944_DI29HbLF82lzzuz8nMoBWwQztbcSqoie.png?GalaxyAccessKeyId=AKVGLQWBOVIRQ3XLEW&Expires=9223372036854775807&Signature=jza8CN8wZTkez98vXD61naSfC5s="
     },
     "firmware": {
-      "changeLog": "\u00b7 Fix known issues\n0010",
+      "changeLog": "· Fix known issues\n0010",
       "diff_md5": "",
       "diff_safe_url": "",
       "diff_url": "",
       "force": false,
-      "fw_change_log": "\u00b7 Fix known issues",
+      "fw_change_log": "· Fix known issues",
       "mcu_change_log": "0010",
       "mcu_md5": "f2e7334cc50abb8ac194d5e388ba6ee0",
       "mcu_safe_url": "https://fk-res-abroad-cdn.home.mi.com/default/f2e7334cc50abb8ac194d5e388ba6ee0_mcu_navee1.scooter.t2211.bin?GalaxyAccessKeyId=5721718224520&Expires=1803398401982&Signature=bb2QEA0zFFOsXLhPbsyKQC3Bqcw=",
@@ -290,12 +290,12 @@
       "imageMin": "https://cdn.awsde0-fusion.fds.api.mi-img.com/iotweb-product-center/developer_1768793321941_WHYMoOVC99f9ZhxvEGJfPh4tpz2N1Szy.png?GalaxyAccessKeyId=AKVGLQWBOVIRQ3XLEW&Expires=9223372036854775807&Signature=seBpihUDMJMsRoRBJf85Uw1OorM="
     },
     "firmware": {
-      "changeLog": "\u00b7 Fix known issues\noptimize user experience",
+      "changeLog": "· Fix known issues\noptimize user experience",
       "diff_md5": "",
       "diff_safe_url": "",
       "diff_url": "",
       "force": false,
-      "fw_change_log": "\u00b7 Fix known issues",
+      "fw_change_log": "· Fix known issues",
       "mcu_change_log": "optimize user experience",
       "mcu_md5": "abe95da726ca11a95902f322abe434dc",
       "mcu_safe_url": "https://fk-res-abroad-cdn.home.mi.com/default/abe95da726ca11a95902f322abe434dc_mcu_navee1.scooter.t2214.bin?GalaxyAccessKeyId=5721718224520&Expires=1803398402087&Signature=x+DlUTwj24z7s+DOVzRPFakMEPY=",
@@ -316,12 +316,12 @@
       "imageMin": "https://cdn.awsde0-fusion.fds.api.mi-img.com/iotweb-product-center/developer_1663244702072_7i3TaDnZeJje9QnAjbvuzYhL95baFAq5.png?GalaxyAccessKeyId=AKVGLQWBOVIRQ3XLEW&Expires=9223372036854775807&Signature=G2GLFwOcAE9qnwdrnhNxjy2m8Zg="
     },
     "firmware": {
-      "changeLog": "1\u3001",
+      "changeLog": "1、",
       "diff_md5": "",
       "diff_safe_url": "",
       "diff_url": "",
       "force": false,
-      "fw_change_log": "1\u3001",
+      "fw_change_log": "1、",
       "mcu_change_log": "",
       "md5": "9d716898e58d92675b1867e08bfa8959",
       "rec": false,
@@ -520,7 +520,7 @@
   },
   {
     "extra": {
-      "imageMin": "https://cnbj1.fds.api.xiaomi.com/iotweb-product-center/96150d58b1c3c40bb7fbd6a441375643_\u7c73\u5bb6\u4e09\u4ee3\u6df1\u8272168.png?GalaxyAccessKeyId=AKVGLQWBOVIRQ3XLEW&Expires=9223372036854775807&Signature=w+8bDkQVrL4ud8CBsJBgFmICE5g="
+      "imageMin": "https://cnbj1.fds.api.xiaomi.com/iotweb-product-center/96150d58b1c3c40bb7fbd6a441375643_米家三代深色168.png?GalaxyAccessKeyId=AKVGLQWBOVIRQ3XLEW&Expires=9223372036854775807&Signature=w+8bDkQVrL4ud8CBsJBgFmICE5g="
     },
     "firmware": {
       "changeLog": "1. Improve firmware data security",
@@ -696,13 +696,13 @@
       "imageMin": "https://cdn.awsde0-fusion.fds.api.mi-img.com/iotweb-product-center/developer_1757928904358_HdDx3JDnncuOMoudsCNFdjsTK95HWaSP.png?GalaxyAccessKeyId=AKVGLQWBOVIRQ3XLEW&Expires=9223372036854775807&Signature=2VijUvgPUAqhINsQtfBpmY4zX8A="
     },
     "firmware": {
-      "changeLog": "\u2022 Fixed some known issues.\n\u2022 Optimized user experience.",
+      "changeLog": "• Fixed some known issues.\n• Optimized user experience.",
       "diff_md5": "",
       "diff_safe_url": "",
       "diff_url": "",
       "force": false,
-      "fw_change_log": "\u2022 Fixed some known issues.",
-      "mcu_change_log": "\u2022 Optimized user experience.",
+      "fw_change_log": "• Fixed some known issues.",
+      "mcu_change_log": "• Optimized user experience.",
       "mcu_md5": "7e6e02cafdf7d70171d0e9ed01705a85",
       "mcu_safe_url": "https://fk-res-abroad-cdn.home.mi.com/default/7e6e02cafdf7d70171d0e9ed01705a85_mcu_xiaomi.scooter.6.bin?GalaxyAccessKeyId=5721718224520&Expires=1797335125009&Signature=TAJAuVjDhZ2JUVoRAWgn9G121jY=",
       "mcu_version": "0115",
@@ -722,23 +722,23 @@
       "imageMin": "https://cdn.awsde0-fusion.fds.api.mi-img.com/iotweb-product-center/developer_1757905505219_dFmnSki68RIkefgyUdcnwyfjhsZEhvfy.png?GalaxyAccessKeyId=AKVGLQWBOVIRQ3XLEW&Expires=9223372036854775807&Signature=6Z9vZpZl90d07JCp0bDQNJp/eKI="
     },
     "firmware": {
-      "changeLog": "\u2022 Fixed some known issues.\n\u2022 Optimized user experience.",
+      "changeLog": "• Fixed some known issues.\n• Optimized user experience.",
       "diff_md5": "",
       "diff_safe_url": "",
       "diff_url": "",
       "force": false,
-      "fw_change_log": "\u2022 Fixed some known issues.",
-      "mcu_change_log": "\u2022 Optimized user experience.",
+      "fw_change_log": "• Fixed some known issues.",
+      "mcu_change_log": "• Optimized user experience.",
       "mcu_md5": "34da315e27ced3ad5a737830870254b1",
       "mcu_safe_url": "https://fk-res-abroad-cdn.home.mi.com/default/34da315e27ced3ad5a737830870254b1_mcu_xiaomi.scooter.6lite.bin?GalaxyAccessKeyId=5721718224520&Expires=1810915202055&Signature=LFkeDCqOPFygYw/n328H0AuSfv4=",
       "mcu_version": "0128",
-      "md5": "333b9659c8df5f6d4cc17ce07e17effc",
+      "md5": "6124288b23023e48a56efdb57d826260",
       "rec": false,
-      "safe_url": "https://fk-res-abroad-cdn.home.mi.com/default/333b9659c8df5f6d4cc17ce07e17effc_upd_xiaomi.scooter.6lite.bin?GalaxyAccessKeyId=5721718224520&Expires=1810915202045&Signature=gSIHgZvoTz0FrF/g9Yhs1zcgeXk=",
+      "safe_url": "https://fk-res-abroad-cdn.home.mi.com/default/6124288b23023e48a56efdb57d826260_upd_xiaomi.scooter.6lite.bin?GalaxyAccessKeyId=5721718224520&Expires=1797327818372&Signature=gwxd/+tfLcn4M01eH/PLkw2on74=",
       "time_out": 30,
-      "upload_time": 1764387496,
-      "url": "https://fk-res-abroad-cdn.home.mi.com/default/333b9659c8df5f6d4cc17ce07e17effc_upd_xiaomi.scooter.6lite.bin?GalaxyAccessKeyId=5721718224520&Expires=1810915202045&Signature=gSIHgZvoTz0FrF/g9Yhs1zcgeXk=",
-      "version": "2.7.0_0026"
+      "upload_time": 1781775818,
+      "url": "https://fk-res-abroad-cdn.home.mi.com/default/6124288b23023e48a56efdb57d826260_upd_xiaomi.scooter.6lite.bin?GalaxyAccessKeyId=5721718224520&Expires=1797327818372&Signature=gwxd/+tfLcn4M01eH/PLkw2on74=",
+      "version": "2.7.0_0028"
     },
     "model": "xiaomi.scooter.6lite",
     "name": "Xiaomi Electric Scooter 6 Lite"
@@ -748,13 +748,13 @@
       "imageMin": "https://cdn.awsde0-fusion.fds.api.mi-img.com/iotweb-product-center/cb6acb8b635fd1a889cfd63c66a51a62_1749602395802.png?GalaxyAccessKeyId=AKVGLQWBOVIRQ3XLEW&Expires=9223372036854775807&Signature=WknEITNVn+Pn67CIf+AMJTTAZ7I="
     },
     "firmware": {
-      "changeLog": "\u2022 Fixed some known issues.\n\u2022 Optimized user experience.",
+      "changeLog": "• Fixed some known issues.\n• Optimized user experience.",
       "diff_md5": "",
       "diff_safe_url": "",
       "diff_url": "",
       "force": false,
-      "fw_change_log": "\u2022 Fixed some known issues.",
-      "mcu_change_log": "\u2022 Optimized user experience.",
+      "fw_change_log": "• Fixed some known issues.",
+      "mcu_change_log": "• Optimized user experience.",
       "mcu_md5": "c08dcbc9ad13f3ad827ed533f63cddda",
       "mcu_safe_url": "https://fk-res-abroad-cdn.home.mi.com/default/c08dcbc9ad13f3ad827ed533f63cddda_mcu_xiaomi.scooter.6pro.bin?GalaxyAccessKeyId=5721718224520&Expires=1784705852728&Signature=+WYa17xgSFQQxWbdl++lmW9KJDU=",
       "mcu_version": "0051",
@@ -826,13 +826,13 @@
       "imageMin": "https://cdn.awsde0-fusion.fds.api.mi-img.com/iotweb-product-center/7c85dedc347da78d330ff5ae874dcfaa_1691652893073.png?GalaxyAccessKeyId=AKVGLQWBOVIRQ3XLEW&Expires=9223372036854775807&Signature=QiEKLc4nvrgci7GRE2uCZx13nJ4="
     },
     "firmware": {
-      "changeLog": "\u00b7 Fix known issues\n\u00b7 Optimize user experience",
+      "changeLog": "· Fix known issues\n· Optimize user experience",
       "diff_md5": "",
       "diff_safe_url": "",
       "diff_url": "",
       "force": false,
-      "fw_change_log": "\u00b7 Fix known issues",
-      "mcu_change_log": "\u00b7 Optimize user experience",
+      "fw_change_log": "· Fix known issues",
+      "mcu_change_log": "· Optimize user experience",
       "mcu_md5": "83ca1d23efe93e0858feff38c6ff5560",
       "mcu_safe_url": "https://fk-res-abroad-cdn.home.mi.com/default/83ca1d23efe93e0858feff38c6ff5560_mcu_xiaomi.scooter.t2336.bin?GalaxyAccessKeyId=5721718224520&Expires=1795622402328&Signature=EIWEgu/Mt0/DpR6ZVOeQl3orbVs=",
       "mcu_version": "0010",
@@ -851,7 +851,7 @@
     "model": 9901,
     "name": "NAVEE S2 (9901)",
     "firmware": {
-      "changeLog": "",
+      "changeLog": "This update brings refined improvements and enhanced experience. Update to enjoy the vehicle at its best., This update brings refined improvements and enhanced experience. Update to enjoy the vehicle at its best., This update brings refined improvements and enhanced experience. Update to enjoy the vehicle at its best.",
       "safe_url": "https://myusnavee.s3.amazonaws.com/2025/10/27/97d5ace5dbab4ad690187ce1907dc913.bin",
       "version": "2.0.0.1",
       "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2025/10/27/380cd2178fdb46a1a33d446c10e1e85e.bin",
@@ -869,83 +869,87 @@
     "model": 9701,
     "name": "NAVEE NT5 Max (9701)",
     "firmware": {
-      "changeLog": "Fix known issues",
-      "safe_url": "https://myusnavee.s3.amazonaws.com/2025/12/12/2996148ed0c0470bbdf12db41498e882.bin",
-      "version": "3.0.0.3"
+      "changeLog": "General improvements and optimizations., General improvements and optimizations.",
+      "safe_url": "https://myusnavee.s3.amazonaws.com/2026/06/08/9c584ee62b50492fbf770a4bee22c7ec.bin",
+      "version": "3.0.2.2",
+      "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2026/06/19/279d9a8fc76e49f082faecd3dadb7db3.bin",
+      "mcu_version": "0.0.1.0"
     },
     "extra": {
       "imageMin": "https://myusnavee.s3.amazonaws.com/2025/11/14/3606b61454f14a16a7377d92ab121c7b.png",
       "imageMax": "https://myusnavee.s3.amazonaws.com/2025/11/14/4653f115c9a44750b7a60838208412a6.png",
-      "manual": "https://myusnavee.s3.amazonaws.com/2025/09/19/2b5d2de9504a4e078b4ccd54bd97ff9d.pdf"
+      "manual": "https://myusnavee.s3.amazonaws.com/2026/01/19/614db6aab193408f8c905f4d89ce1a3f.pdf"
     }
   },
   {
     "model": 9501,
     "name": "NAVEE NT5 Ultra X",
     "firmware": {
-      "changeLog": "Fix known issues",
-      "safe_url": "https://myusnavee.s3.amazonaws.com/2025/12/12/50640f32b67e49a2bb068742373d3c7e.bin",
-      "version": "3.0.0.3"
+      "changeLog": "1. Optimized system performance\n2. Improved system stability",
+      "safe_url": "https://myusnavee.s3.amazonaws.com/2026/02/02/fd0f8a9f3d0c4aa69d5213c830922fbe.bin",
+      "version": "3.0.1.6"
     },
     "extra": {
       "imageMin": "https://myusnavee.s3.amazonaws.com/2025/11/14/a1749fe08e0a4b4faf178dc0b754f1cb.png",
       "imageMax": "https://myusnavee.s3.amazonaws.com/2025/11/14/8fd483c997f14cdbb72a9ea0596ec44d.png",
-      "manual": "https://myusnavee.s3.amazonaws.com/2025/09/10/6b103fbc7802435ca767c0dfe73b6965.pdf"
+      "manual": "https://myusnavee.s3.amazonaws.com/2026/01/19/7e79c7504e2141bd9296ad73c359f67e.pdf"
     }
   },
   {
     "model": 9301,
     "name": "NAVEE NT5 Max (9301)",
     "firmware": {
-      "changeLog": "Fix known issues",
-      "bms_safe_url": "https://myusnavee.s3.amazonaws.com/2025/12/22/c75cfacff2554c7e81bc5d2f8b762cb9.bin",
-      "bms_version": "1.0.1.4"
+      "changeLog": "General improvements and optimizations., General improvements and optimizations.",
+      "safe_url": "https://myusnavee.s3.amazonaws.com/2026/06/08/23142727ed564bfb8dea5ac321c9fb11.bin",
+      "version": "3.0.2.2",
+      "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2026/06/19/4cc6b951eb134f61b52b39a3e778f304.bin",
+      "mcu_version": "0.0.0.6"
     },
     "extra": {
       "imageMin": "https://myusnavee.s3.amazonaws.com/2025/11/14/0655eb3c9f8c4c14838d36599e2a7e7f.png",
       "imageMax": "https://myusnavee.s3.amazonaws.com/2025/11/14/8e6fa5931ac74e6f82157a75fb65c0ef.png",
-      "manual": "https://myusnavee.s3.amazonaws.com/2025/09/10/94f47ac5c0b24629885ba0decbc67859.pdf"
+      "manual": "https://myusnavee.s3.amazonaws.com/2026/01/19/3b81d35b98214db28043b756516c970e.pdf"
     }
   },
   {
     "model": 8501,
     "name": "NAVEE GT5 Max",
     "firmware": {
-      "changeLog": "",
-      "safe_url": "https://myusnavee.s3.amazonaws.com/2025/11/10/20409137f0e343e3952f32b2b5d312c5.bin",
-      "version": "0.0.0.5",
+      "changeLog": "1. Optimized system performance\n2. Improved system stability, 1. Optimized system performance\n2. Improved system stability",
+      "safe_url": "https://myusnavee.s3.amazonaws.com/2026/01/30/02e1dcd86ede426694544adb0165932a.bin",
+      "version": "1.0.0.4",
       "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2025/10/28/2e661dfc59f2443e9ac253f80e6fa33a.bin",
       "mcu_version": "0.0.1.1"
     },
     "extra": {
       "imageMin": "https://myusnavee.s3.amazonaws.com/2025/11/20/78da1c035e874624ab45b276cdbac7fd.png",
       "imageMax": "https://myusnavee.s3.amazonaws.com/2025/11/20/1431516176ba4666834fb3172f063854.png",
-      "manual": "https://myusnavee.s3.amazonaws.com/2025/12/02/4e5f856836ee4c0f9d53a6227f2bf619.pdf"
+      "manual": "https://myusnavee.s3.amazonaws.com/2026/01/20/35e6ff4d6a594e0b92d3d2409b37add2.pdf"
     }
   },
   {
     "model": 8401,
     "name": "NAVEE GT5 Pro",
     "firmware": {
-      "changeLog": "Formal",
-      "safe_url": "https://myusnavee.s3.amazonaws.com/2025/11/10/ab474c0791774ff89c784bfcd01bc76b.bin",
-      "version": "0.0.0.5",
-      "bms_safe_url": "https://myusnavee.s3.amazonaws.com/2025/12/18/218edf76bde6441b8a313d3fd5e9794f.bin",
-      "bms_version": "1.0.1.4"
+      "changeLog": "1. Optimized system performance\n2. Improved system stability, This update brings refined improvements and enhanced experience. Update to enjoy the vehicle at its best.",
+      "safe_url": "https://myusnavee.s3.amazonaws.com/2026/01/30/b2abae129b0846edb4e724da8ca4e85f.bin",
+      "version": "1.0.0.4",
+      "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2026/04/15/f3ef0cbc67cd489aa5f495b512e7b841.bin",
+      "mcu_version": "0.0.1.3"
     },
     "extra": {
       "imageMin": "https://myusnavee.s3.amazonaws.com/2025/11/20/beaad6b8907c4a7b9d5be95caeca9b71.png",
       "imageMax": "https://myusnavee.s3.amazonaws.com/2025/11/20/b65d9490d17b45209066049d325a7013.png",
-      "manual": "https://myusnavee.s3.amazonaws.com/2025/12/02/e48ac8376c81498185fc9ba27169fc09.pdf"
+      "manual": "https://myusnavee.s3.amazonaws.com/2026/01/20/ed3d55e040814b39adcdfced002d4273.pdf"
     }
   },
   {
     "model": 6001,
-    "name": "NAVEE N65i II",
+    "name": "NAVEE N65i II (6001)",
     "firmware": {
-      "changeLog": "",
-      "safe_url": "https://myusnavee.s3.amazonaws.com/2025/11/10/d145593236204a15961cd0700c3ad073.bin",
-      "version": "2.0.5.3",
+      "changeLog": "1. Optimized system performance\n2. Improved system stability, 1. Optimized system performance\n2. Improved system stability",
+      "safe_url": "https://myusnavee.s3.amazonaws.com/2026/03/06/9243fc99295b4aa595427b628c53f690.bin",
+      "version": "2.0.5.8",
       "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2025/10/20/5b7b49a19e5b43d196b3f792a4344a4d.bin",
       "mcu_version": "0.0.0.5"
     },
@@ -959,9 +963,9 @@
     "model": 5901,
     "name": "NAVEE XT5 Max",
     "firmware": {
-      "changeLog": "",
-      "safe_url": "https://myusnavee.s3.amazonaws.com/2025/11/10/4a3f2f8e82c041abb8f1437b3c79c4bd.bin",
-      "version": "2.0.2.8",
+      "changeLog": "This update brings refined improvements and enhanced experience. Update to enjoy the vehicle at its best., 1. Optimized system performance\n2. Improved system stability",
+      "safe_url": "https://myusnavee.s3.amazonaws.com/2026/04/01/ded401fbd8eb47c2bc8fc8d70e2c2e10.bin",
+      "version": "3.0.2.0",
       "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2025/11/10/62f16f401189432fb05f0eaf3cfa1d35.bin",
       "mcu_version": "0.0.1.0"
     },
@@ -975,11 +979,11 @@
     "model": 5801,
     "name": "NAVEE XT5 Ultra",
     "firmware": {
-      "changeLog": "",
-      "safe_url": "https://myusnavee.s3.amazonaws.com/2025/11/10/9d1c9f581fb84ea9aad99d94421ed5c4.bin",
-      "version": "2.0.2.8",
-      "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2025/08/26/14840ab300904ff196cf38bb6aeff481.bin",
-      "mcu_version": "0.0.2.3"
+      "changeLog": "This update brings refined improvements and enhanced experience. Update to enjoy the vehicle at its best., 1. Optimized system performance\n2. Improved system stability",
+      "safe_url": "https://myusnavee.s3.amazonaws.com/2026/04/01/7df9ae8000ab40248788b45d8c64ec8f.bin",
+      "version": "3.0.2.0",
+      "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2026/01/06/bbab982cc4b64d1694db1e7737fdc030.bin",
+      "mcu_version": "0.0.2.7"
     },
     "extra": {
       "imageMin": "https://myusnavee.s3.amazonaws.com/2025/08/19/97bf4bb76483410b963b4ec80c4e5939.png",
@@ -989,15 +993,13 @@
   },
   {
     "model": 5701,
-    "name": "NAVEE G5 MAX",
+    "name": "NAVEE G5 Max",
     "firmware": {
-      "changeLog": "",
-      "safe_url": "https://myusnavee.s3.amazonaws.com/2025/09/25/d2b5a5a5d9a24060bb1b12839eaa3c73.bin",
-      "version": "2.0.5.2",
+      "changeLog": "1. Optimized system performance\n2. Improved system stability, 1. Optimized system performance\n2. Improved system stability",
+      "safe_url": "https://myusnavee.s3.amazonaws.com/2026/02/06/87dd2a6d847044bb9031bec9640f01a9.bin",
+      "version": "2.0.5.7",
       "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2025/07/05/375628672694484c970ffbf9d2fc92ef.bin",
-      "mcu_version": "0.0.0.5",
-      "bms_safe_url": "https://myusnavee.s3.amazonaws.com/2025/06/26/ae518f52581b44188d28b4cbe2546b20.bin",
-      "bms_version": "3.1.0.1"
+      "mcu_version": "0.0.0.5"
     },
     "extra": {
       "imageMin": "https://myusnavee.s3.amazonaws.com/2025/07/10/1f3dab682ae34631a6be413fb7b2986e.png",
@@ -1009,13 +1011,11 @@
     "model": 5601,
     "name": "NAVEE G5 pro",
     "firmware": {
-      "changeLog": "",
-      "safe_url": "https://myusnavee.s3.amazonaws.com/2025/09/25/919cdc3a66b84a08bd9e7f69f1409c06.bin",
-      "version": "2.0.5.2",
-      "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2025/07/05/d02d169308b34bd28c7f46ed764d2c2f.bin",
-      "mcu_version": "0.0.0.3",
-      "bms_safe_url": "https://myusnavee.s3.amazonaws.com/2025/06/26/e4527f229f0348f88e901d38746e94d8.bin",
-      "bms_version": "3.1.0.1"
+      "changeLog": "1. Optimized system performance\n2. Improved system stability, This update includes general optimizations and experience improvements.",
+      "safe_url": "https://myusnavee.s3.amazonaws.com/2026/02/06/11842375f15e4184a5ba80915a0fb3e8.bin",
+      "version": "2.0.5.7",
+      "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2026/04/15/380ff34d5c784dc4bd9a843496e29ba9.bin",
+      "mcu_version": "0.0.0.4"
     },
     "extra": {
       "imageMin": "https://myusnavee.s3.amazonaws.com/2025/07/10/ae02f804dc154ecbb3c24072aedcc7d2.png",
@@ -1027,11 +1027,13 @@
     "model": 5501,
     "name": "NAVEE Birdie 3x",
     "firmware": {
-      "changeLog": "Optimize the user experience of the implementation mode",
-      "safe_url": "https://myusnavee.s3.amazonaws.com/2025/10/22/e0f22d1b576c44738b8a0bf6c4737834.bin",
-      "version": "2.0.1.2",
-      "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2025/10/15/b95acccda4b046cb926dbb8ff06d5b54.bin",
-      "mcu_version": "0.0.2.8"
+      "changeLog": "change in accordance with the interaction logic, 版本升级, 版本升级",
+      "safe_url": "https://myusnavee.s3.amazonaws.com/2025/12/08/a972d638576448fe918dbc7517c1512c.bin",
+      "version": "2.0.1.5",
+      "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2026/07/31/09f3dc2302e649189e2cf0dafaac62f3.bin",
+      "mcu_version": "0.0.4.3",
+      "bms_safe_url": "https://myusnavee.s3.amazonaws.com/2026/05/09/879fd2ccb920467b8f2ec53acbfc1efa.bin",
+      "bms_version": "1.0.0.0"
     },
     "extra": {
       "imageMin": "https://myusnavee.s3.amazonaws.com/2025/04/27/79f389fa2a3f47248f24645edece3a80.png",
@@ -1043,9 +1045,9 @@
     "model": 5401,
     "name": "NAVEE G5",
     "firmware": {
-      "changeLog": "",
-      "safe_url": "https://myusnavee.s3.amazonaws.com/2025/09/25/ab332051c9d64c79881c573aa7c66463.bin",
-      "version": "2.0.5.2",
+      "changeLog": "1. Optimized system performance\n2. Improved system stability, 1. Optimized system performance\n2. Improved system stability, 1. Optimized system performance\n2. Improved system stability",
+      "safe_url": "https://myusnavee.s3.amazonaws.com/2026/02/06/6ae8a85e1e7a48b6b413b6007283ce69.bin",
+      "version": "2.0.5.7",
       "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2025/12/04/e926cfa03d084bf695d6a8da1f46fa9e.bin",
       "mcu_version": "0.0.0.5",
       "bms_safe_url": "https://myusnavee.s3.amazonaws.com/2025/10/27/ecf82145ba514c9cab30e5add5df8e91.bin",
@@ -1061,9 +1063,9 @@
     "model": 5301,
     "name": "NAVEE XT5 Pro",
     "firmware": {
-      "changeLog": "",
-      "safe_url": "https://myusnavee.s3.amazonaws.com/2025/11/10/fb68ea9ab55f4358bced1090b6d03622.bin",
-      "version": "2.0.2.8",
+      "changeLog": "This update brings refined improvements and enhanced experience. Update to enjoy the vehicle at its best., 1. Optimized system performance\n2. Improved system stability",
+      "safe_url": "https://myusnavee.s3.amazonaws.com/2026/04/01/83f778fed5d84b2aa0de79a950099a9b.bin",
+      "version": "3.0.2.0",
       "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2025/10/10/e25c25af3f5445caa7c3c58224745dfb.bin",
       "mcu_version": "0.0.1.0"
     },
@@ -1077,11 +1079,11 @@
     "model": 5201,
     "name": "NAVEE K100",
     "firmware": {
-      "changeLog": "Optimize the SOC transition after upgrading during charging and optimize the static current sampling",
-      "safe_url": "https://myusnavee.s3.amazonaws.com/2025/11/24/bff45a95ee41452b843a4d0cbdd65146.bin",
+      "changeLog": "This update brings refined improvements and enhanced experience. Update to enjoy the vehicle at its best., General improvements and optimizations.",
+      "safe_url": "https://myusnavee.s3.amazonaws.com/2026/04/21/a00e301453684cec905e1382a702e0e0.bin",
       "version": "0.0.1.2",
-      "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2025/10/23/1bf40729b98f4cb3903baed37fc02b00.bin",
-      "mcu_version": "0.0.3.2"
+      "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2026/04/10/abd35a00e0714ab18a2af922471e53c9.bin",
+      "mcu_version": "0.0.3.3"
     },
     "extra": {
       "imageMin": "https://myusnavee.s3.amazonaws.com/2025/07/08/725659fa74b745b0ac04f9151cf891b6.png",
@@ -1093,8 +1095,8 @@
     "model": 5101,
     "name": "NAVEE K100 Pro",
     "firmware": {
-      "changeLog": "Optimize the SOC transition after upgrading during charging and optimize the static current sampling",
-      "safe_url": "https://myusnavee.s3.amazonaws.com/2025/11/24/0e2ebccc8432435b88a7084b1606a5ab.bin",
+      "changeLog": "This update brings refined improvements and enhanced experience. Update to enjoy the vehicle at its best., This update brings refined improvements and enhanced experience. Update to enjoy the vehicle at its best.",
+      "safe_url": "https://myusnavee.s3.amazonaws.com/2026/04/21/6cda7dc847674a5a82b3e0bfb13e0723.bin",
       "version": "0.0.1.2",
       "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2025/10/10/1bb10dd7e5144f9e936d79a4bc6a3ef0.bin",
       "mcu_version": "0.0.3.2"
@@ -1109,11 +1111,11 @@
     "model": 5001,
     "name": "NAVEE K100 Max",
     "firmware": {
-      "changeLog": "Optimize the problems of inaccurate SOC battery level detection and static current sampling",
-      "safe_url": "https://myusnavee.s3.amazonaws.com/2025/11/19/8084274491504301adff7cda1fb98e59.bin",
-      "version": "0.0.1.2",
-      "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2025/09/30/f1af25b72e0841a596c9e1586d9182ea.bin",
-      "mcu_version": "0.0.3.3"
+      "changeLog": "This update includes general optimizations and experience improvements., This update includes general optimizations and experience improvements.",
+      "safe_url": "https://myusnavee.s3.amazonaws.com/2026/06/01/09a6c871f71d4e2ca5e5f03c1d387ea0.bin",
+      "version": "0.0.1.4",
+      "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2026/06/01/525529d5835c47da9968251407eea78f.bin",
+      "mcu_version": "0.0.3.4"
     },
     "extra": {
       "imageMin": "https://myusnavee.s3.amazonaws.com/2025/07/08/dfb69958035748e8822919e1137091a5.png",
@@ -1125,11 +1127,13 @@
     "model": 4801,
     "name": "NAVEE Birdie 3",
     "firmware": {
-      "changeLog": "Optimize the user experience of the implementation mode",
-      "safe_url": "https://myusnavee.s3.amazonaws.com/2025/10/31/be8f842f15854e69b2397529d0b5a7c4.bin",
-      "version": "2.0.1.2",
-      "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2025/10/31/9906e936689a4cd2b8ccc93db22d00e6.bin",
-      "mcu_version": "0.0.2.8"
+      "changeLog": "版本升级, 版本升级, 版本升级",
+      "safe_url": "https://myusnavee.s3.amazonaws.com/2026/05/09/8af43be27c3d45bf8b81789eac7e73da.bin",
+      "version": "2.0.1.5",
+      "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2026/07/31/b50bd664b9d144ce8eb434e29e157ea8.bin",
+      "mcu_version": "0.0.4.3",
+      "bms_safe_url": "https://myusnavee.s3.amazonaws.com/2026/05/09/193de173a46c4087ab171942e0ba2f3f.bin",
+      "bms_version": "1.0.0.0"
     },
     "extra": {
       "imageMin": "https://myusnavee.s3.amazonaws.com/2025/04/27/516e80ef39814f1cb39a07ffb53b4e20.png",
@@ -1141,7 +1145,7 @@
     "model": 4501,
     "name": "NAVEE V50i Pro II",
     "firmware": {
-      "changeLog": "null",
+      "changeLog": "1. Optimized system performance\n2. Improved system stability",
       "safe_url": "https://myusnavee.s3.amazonaws.com/2025/04/02/421482cec26644bcb8eaada487effc14.bin",
       "version": "2.0.0.8"
     },
@@ -1155,7 +1159,7 @@
     "model": 4401,
     "name": "NAVEE V40i Pro II",
     "firmware": {
-      "changeLog": "null",
+      "changeLog": "1. Optimized system performance\n2. Improved system stability, 1. Optimized system performance\n2. Improved system stability",
       "safe_url": "https://myusnavee.s3.amazonaws.com/2025/04/02/c43dd63e791c4f2897878d35ce0192b9.bin",
       "version": "2.0.0.8",
       "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2025/03/31/5a4a17e49d89472f88e514feb2d592c2.bin",
@@ -1171,7 +1175,7 @@
     "model": 4301,
     "name": "NAVEE V25i Pro II",
     "firmware": {
-      "changeLog": "\u589e\u52a0\u4e2d\u89c4",
+      "changeLog": "1. Optimized system performance\n2. Improved system stability",
       "safe_url": "https://myusnavee.s3.amazonaws.com/2025/04/08/0d496a6e54704d2ea98a00d2b1ad7992.bin",
       "version": "2.0.0.8"
     },
@@ -1185,7 +1189,7 @@
     "model": 4201,
     "name": "NAVEE V3 Pro",
     "firmware": {
-      "changeLog": "",
+      "changeLog": "This update brings refined improvements and enhanced experience. Update to enjoy the vehicle at its best., This update brings refined improvements and enhanced experience. Update to enjoy the vehicle at its best.",
       "safe_url": "https://myusnavee.s3.amazonaws.com/2024/12/03/9c6102e4ec384941983914703c112a1f.bin",
       "version": "2.0.0.1",
       "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2024/12/04/78a895dd0c984a81871bbd604ca06bc6.bin",
@@ -1201,11 +1205,11 @@
     "model": 4101,
     "name": "NAVEE E25",
     "firmware": {
-      "changeLog": "null",
-      "safe_url": "https://myusnavee.s3.amazonaws.com/2024/11/27/3775b85577e747879a33cb3d35efc6c6.bin",
-      "version": "2.0.0.5",
-      "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2024/11/27/dd052697b8974bb1a698e3c064179385.bin",
-      "mcu_version": "0.0.0.6"
+      "changeLog": "General improvements and optimizations., General improvements and optimizations.",
+      "safe_url": "https://myusnavee.s3.amazonaws.com/2026/07/13/e7299dd53a3047db88823e062ace5789.bin",
+      "version": "2.0.0.7",
+      "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2026/07/08/126d4290763c4d2ea96e4c5c5bb44151.bin",
+      "mcu_version": "0.0.0.7"
     },
     "extra": {
       "imageMin": "https://myusnavee.s3.amazonaws.com/2024/12/19/b08fabc8746948de9a16c179f29f01b3.png",
@@ -1217,11 +1221,11 @@
     "model": 4001,
     "name": "NAVEE E20",
     "firmware": {
-      "changeLog": "null",
-      "safe_url": "https://myusnavee.s3.amazonaws.com/2024/11/27/6d1e4bc9556c48859611ba85232efc21.bin",
-      "version": "2.0.0.5",
-      "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2024/11/27/dfebc887d0c74757a8618ec16de1131e.bin",
-      "mcu_version": "0.0.0.6"
+      "changeLog": "General improvements and optimizations., General improvements and optimizations.",
+      "safe_url": "https://myusnavee.s3.amazonaws.com/2026/07/13/23486c3688e04d5980d8764528cc8daa.bin",
+      "version": "2.0.0.7",
+      "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2026/07/08/3c97f947d9d34894906c68953b7a0595.bin",
+      "mcu_version": "0.0.0.7"
     },
     "extra": {
       "imageMin": "https://myusnavee.s3.amazonaws.com/2024/12/19/6ef8999bc85d44298e8bda83fb47e2eb.png",
@@ -1231,15 +1235,13 @@
   },
   {
     "model": 3801,
-    "name": "NAVEE ST3 PRO",
+    "name": "NAVEE ST3 Pro (3801)",
     "firmware": {
-      "changeLog": "",
-      "safe_url": "https://myusnavee.s3.amazonaws.com/2025/12/12/f707bb8837044fdc9e2c604483977b5b.bin",
-      "version": "2.0.3.1",
-      "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2025/09/01/a0692ba787074c208c3530f45af516ab.bin",
-      "mcu_version": "0.0.1.5",
-      "bms_safe_url": "https://myusnavee.s3.amazonaws.com/2025/10/24/0a47df2acdc8419a8db1ff78af3bfeea.bin",
-      "bms_version": "1.0.0.4"
+      "changeLog": "General improvements and optimizations., General improvements and optimizations.",
+      "safe_url": "https://myusnavee.s3.amazonaws.com/2026/08/05/f8228016aacc4864ade8ecaf24874418.bin",
+      "version": "2.0.4.6",
+      "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2026/07/23/f8b684cb472a4b199e621869a9ee5d5e.bin",
+      "mcu_version": "0.0.2.0"
     },
     "extra": {
       "imageMin": "https://myusnavee.s3.amazonaws.com/2025/08/13/4631638d553848f9b5ab78f6e9a617d6.png",
@@ -1251,11 +1253,11 @@
     "model": 3701,
     "name": "NAVEE ST3",
     "firmware": {
-      "changeLog": "1. Optimize speed experience;\n2. Fix known issues.",
-      "safe_url": "https://myusnavee.s3.amazonaws.com/2025/12/12/5f17310a55f34938ba8cac18b0cdec05.bin",
-      "version": "2.0.3.1",
-      "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2025/09/01/f45e6237f7e24d3ab88efd038632f919.bin",
-      "mcu_version": "0.0.1.1"
+      "changeLog": "General improvements and optimizations., General improvements and optimizations.",
+      "safe_url": "https://myusnavee.s3.amazonaws.com/2026/08/05/93fbfb134c4348d994cf8aee547f8a34.bin",
+      "version": "2.0.4.6",
+      "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2026/07/22/3b40b6ce7653487e93041c3540eceee5.bin",
+      "mcu_version": "0.0.1.2"
     },
     "extra": {
       "imageMin": "https://myusnavee.s3.amazonaws.com/2025/08/13/f732ac3892484394b3e807a263ba6e90.png",
@@ -1267,13 +1269,11 @@
     "model": 3601,
     "name": "NAVEE GT3 Max",
     "firmware": {
-      "changeLog": "",
-      "safe_url": "https://myusnavee.s3.amazonaws.com/2025/12/12/0841b15d3e214ba0bf80849d5ac5a460.bin",
-      "version": "2.0.3.1",
-      "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2025/09/01/07f3246ce4854df7a0799495969c6795.bin",
-      "mcu_version": "0.0.1.1",
-      "bms_safe_url": "https://myusnavee.s3.amazonaws.com/2025/10/24/695907cdf9c04812baba3c93056a1af3.bin",
-      "bms_version": "1.0.0.4"
+      "changeLog": "General improvements and optimizations., General improvements and optimizations.",
+      "safe_url": "https://myusnavee.s3.amazonaws.com/2026/08/05/7480815602d0418ba92a45ee178e52ec.bin",
+      "version": "2.0.4.6",
+      "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2026/06/30/176da96514444edc88462c60a899f003.bin",
+      "mcu_version": "0.0.1.7"
     },
     "extra": {
       "imageMin": "https://myusnavee.s3.amazonaws.com/2025/08/13/0945a633db6d4588be2e6f7383fc0e03.png",
@@ -1285,9 +1285,9 @@
     "model": 3501,
     "name": "NAVEE GT3",
     "firmware": {
-      "changeLog": "1. Optimize speed experience;\n2. Fix known issues.",
-      "safe_url": "https://myusnavee.s3.amazonaws.com/2025/12/12/f01cdef227474d24951b45f9d714d64e.bin",
-      "version": "2.0.3.1",
+      "changeLog": "General improvements and optimizations., 1. Optimize speed experience;\n2. Fix known issues.",
+      "safe_url": "https://myusnavee.s3.amazonaws.com/2026/08/05/a4d9aeb22fd84b50ac98ec2b6bdac875.bin",
+      "version": "2.0.4.6",
       "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2025/09/01/c17f7c77c4c245dabec9d00bced37717.bin",
       "mcu_version": "0.0.1.1"
     },
@@ -1299,13 +1299,13 @@
   },
   {
     "model": 3401,
-    "name": "NAVEE GT3 Pro",
+    "name": "NAVEE GT3 Pro (3401)",
     "firmware": {
-      "changeLog": "1. Optimize speed experience;\n2. Fix known issues.",
-      "safe_url": "https://myusnavee.s3.amazonaws.com/2025/12/12/2e0fb8f7b1e349b199a723d5e89e20af.bin",
-      "version": "2.0.3.1",
-      "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2025/09/01/3342bc959b094bdcbf1ea6dc20c52f32.bin",
-      "mcu_version": "0.0.1.1"
+      "changeLog": "General improvements and optimizations., General improvements and optimizations.",
+      "safe_url": "https://myusnavee.s3.amazonaws.com/2026/08/05/bc8ba8d2ef6e4e368efe6c4c8974d2c4.bin",
+      "version": "2.0.4.6",
+      "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2026/06/30/7860029c832e4a5484e3833ee9b11aae.bin",
+      "mcu_version": "0.0.1.7"
     },
     "extra": {
       "imageMin": "https://myusnavee.s3.amazonaws.com/2025/08/13/a8edad9dbf9e4e8e97b916adc694cbb7.png",
@@ -1315,9 +1315,9 @@
   },
   {
     "model": 2501,
-    "name": "NAVEE S60 (2501)",
+    "name": "NAVEE S60",
     "firmware": {
-      "changeLog": "null",
+      "changeLog": "",
       "safe_url": "https://myusnavee.s3.amazonaws.com/2024/05/10/19d699bf7c544e42b7a9bdc3e98c1986.bin",
       "version": "1.0.1.0",
       "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2024/02/21/991f3ba1f03446eaa3d62ad4a5311716.bin",
@@ -1333,7 +1333,7 @@
     "model": 1601,
     "name": "NAVEE S40",
     "firmware": {
-      "changeLog": "null",
+      "changeLog": "",
       "safe_url": "https://myusnavee.s3.amazonaws.com/2024/05/10/ccab906ba09947ff896f724c59eb9449.bin",
       "version": "1.0.1.0",
       "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2024/02/21/f05dd98bf8fb45aa8eb832e13484561f.bin",
@@ -1349,7 +1349,7 @@
     "model": 1301,
     "name": "NAVEE V40i/V40i  Pro",
     "firmware": {
-      "changeLog": "null",
+      "changeLog": "",
       "safe_url": "https://myusnavee.s3.amazonaws.com/2024/02/26/20915c0b19b84ba99af8903eeac0e701.bin",
       "version": "0.0.0.6",
       "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2024/02/21/dec2237b2b624fee99086ff9dee4d5be.bin",
@@ -1365,7 +1365,7 @@
     "model": 1291,
     "name": "NAVEE V50i  Pro (1291)",
     "firmware": {
-      "changeLog": "null",
+      "changeLog": "",
       "safe_url": "https://myusnavee.s3.amazonaws.com/2024/06/21/66fc2479c82841a9b66d6bcf3e6507f9.bin",
       "version": "2.0.0.8"
     },
@@ -1379,7 +1379,7 @@
     "model": 1201,
     "name": "NAVEE V50i  Pro (1201)",
     "firmware": {
-      "changeLog": "null",
+      "changeLog": "",
       "safe_url": "https://myusnavee.s3.amazonaws.com/2024/01/05/31e131425b204406bb10fb125bf8a6a1.bin",
       "version": "0.0.0.6",
       "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2024/01/29/dad1c2691b1144218e8d5864d3a1610a.bin",
@@ -1395,7 +1395,7 @@
     "model": 1101,
     "name": "NAVEE N65i",
     "firmware": {
-      "changeLog": "null",
+      "changeLog": "",
       "safe_url": "https://myusnavee.s3.amazonaws.com/2024/02/26/c3dd6f8a80b94bc1a1c50d4ec7e3e99c.bin",
       "version": "0.0.0.5",
       "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2024/02/21/7bcd756aa5be49a49d7cd0ca1966c523.bin",
@@ -1413,7 +1413,7 @@
     "model": 701,
     "name": "NAVEE V25/V25i (701)",
     "firmware": {
-      "changeLog": "null",
+      "changeLog": "",
       "safe_url": "https://myusnavee.s3.amazonaws.com/2024/02/26/a01d2028b5d94b7282521705dc2daaa0.bin",
       "version": "0.0.0.6",
       "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2024/02/21/1732f3e3d9e64962981cfa1433e1baba.bin",
@@ -1423,6 +1423,392 @@
       "imageMin": "https://myusnavee.s3.amazonaws.com/2024/02/23/c173af47e5604476aa95d1627a2a04ef.png",
       "imageMax": "https://myusnavee.s3.amazonaws.com/2024/02/23/b7ca40de4c2547a3b6fa9497addce8be.png",
       "manual": "https://myusnavee.s3.amazonaws.com/2023/11/29/f60cbd2f59a84527bca2e2d9581d384f.pdf"
+    }
+  },
+  {
+    "extra": {
+      "imageMin": "https://cdn.awsde0-fusion.fds.api.mi-img.com/iotweb-product-center/970709bd6edde935d507719160abc686_1782180286600.png?GalaxyAccessKeyId=AKVGLQWBOVIRQ3XLEW&Expires=9223372036854775807&Signature=jcH/aQmVqBamVcV7oWNP81aZY1g="
+    },
+    "firmware": {
+      "changeLog": "• Fixed some known issues.\n• Optimized user experience.",
+      "diff_md5": "",
+      "diff_safe_url": "",
+      "diff_url": "",
+      "force": false,
+      "fw_change_log": "• Fixed some known issues.",
+      "mcu_change_log": "• Optimized user experience.",
+      "mcu_md5": "713c63247ab34d245bf22af674f2dab8",
+      "mcu_safe_url": "https://fk-res-abroad-cdn.home.mi.com/default/713c63247ab34d245bf22af674f2dab8_mcu_xiaomi.scooter.6esstl.bin?GalaxyAccessKeyId=5721718224520&Expires=1794623923556&Signature=Q7733MtkaqpLQDqMYHlIOKuUYpE=",
+      "mcu_version": "0028",
+      "md5": "d0fda590f0a7d8ffec57e80d57581603",
+      "rec": false,
+      "safe_url": "https://fk-res-abroad-cdn.home.mi.com/default/d0fda590f0a7d8ffec57e80d57581603_upd_xiaomi.scooter.6esstl.bin?GalaxyAccessKeyId=5721718224520&Expires=1796614469454&Signature=uT4zXGJ0Jg+xdBmLwLXzpSNOKQM=",
+      "time_out": 30,
+      "upload_time": 1781062469,
+      "url": "https://fk-res-abroad-cdn.home.mi.com/default/d0fda590f0a7d8ffec57e80d57581603_upd_xiaomi.scooter.6esstl.bin?GalaxyAccessKeyId=5721718224520&Expires=1796614469454&Signature=uT4zXGJ0Jg+xdBmLwLXzpSNOKQM=",
+      "version": "2.7.0_0017"
+    },
+    "model": "xiaomi.scooter.6esstl",
+    "name": "Xiaomi Electric Scooter 6 Essential"
+  },
+  {
+    "model": 14701,
+    "name": "NAVEE EXO S Pro",
+    "firmware": {
+      "changeLog": "General optimizations and performance improvements. Added support for the NAVEE App on IOS. Requires NAVEE App v2.1.6 or later.",
+      "safe_url": "https://myusnavee.s3.amazonaws.com/2026/07/22/a7168a1ce2ed4e63aa2429cc5468a042.bin",
+      "version": "3.0.7"
+    },
+    "extra": {
+      "imageMin": "https://myusnavee.s3.amazonaws.com/2026/06/12/b89e3675fc8048fe94110616d01f5bfa.png",
+      "imageMax": "https://myusnavee.s3.amazonaws.com/2026/06/12/584d00dd1261466cbca44bd6425fd54d.png",
+      "manual": "https://myusnavee.s3.amazonaws.com/2026/06/25/fa993d6ca13044709c02b809cc858b7d.pdf"
+    }
+  },
+  {
+    "model": 12901,
+    "name": "NAVEE E60 Pro (12901)",
+    "firmware": {
+      "changeLog": "This update includes general optimizations and experience improvements., This update includes general optimizations and experience improvements.",
+      "safe_url": "https://myusnavee.s3.amazonaws.com/2026/05/22/96bab829d69240009050eb804fe0462e.bin",
+      "version": "2.0.2.5",
+      "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2026/04/28/7354328c40b04f328b402ba137933315.bin",
+      "mcu_version": "0.0.0.7"
+    },
+    "extra": {
+      "imageMin": "https://myusnavee.s3.amazonaws.com/2026/05/11/d52271023e824108ab423a77348a8f9e.png",
+      "imageMax": "https://myusnavee.s3.amazonaws.com/2026/05/11/dc956dfdd54e444ca1c3c8f2343a559e.png",
+      "manual": "https://myusnavee.s3.amazonaws.com/2026/05/11/6b5ea36cc2994530a09da2e63289d580.pdf"
+    }
+  },
+  {
+    "model": 12801,
+    "name": "NAVEE E45 Pro (12801)",
+    "firmware": {
+      "changeLog": "This update includes general optimizations and experience improvements., This update includes general optimizations and experience improvements.",
+      "safe_url": "https://myusnavee.s3.amazonaws.com/2026/06/05/7f7e7139c25d429d918175dc6c59c436.bin",
+      "version": "2.0.2.5",
+      "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2026/04/28/bb708b011918470793716cbaefd0926c.bin",
+      "mcu_version": "0.0.0.7"
+    },
+    "extra": {
+      "imageMin": "https://myusnavee.s3.amazonaws.com/2026/05/18/0b3f52b05a364d49995efa4acdec18be.png",
+      "imageMax": "https://myusnavee.s3.amazonaws.com/2026/05/18/d1d317d1fdac428ea12c9fa80ea5c0a0.png",
+      "manual": "https://myusnavee.s3.amazonaws.com/2026/05/18/8c3bb29073f64e6489f785d084febd67.pdf"
+    }
+  },
+  {
+    "model": 12701,
+    "name": "NAVEE NT3 Max",
+    "firmware": {
+      "changeLog": "General improvements and optimizations., General improvements and optimizations.",
+      "safe_url": "https://myusnavee.s3.amazonaws.com/2026/07/23/b3396b665a874f5ea667add2d72cd7f0.bin",
+      "version": "0.0.0.7",
+      "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2026/07/06/fbe0951e4130436fa9f46253123ed99c.bin",
+      "mcu_version": "0.0.1.0"
+    },
+    "extra": {
+      "imageMin": "https://myusnavee.s3.amazonaws.com/2026/06/05/168e2d6239964e3f93ee3322bab89cf9.png",
+      "imageMax": "https://myusnavee.s3.amazonaws.com/2026/06/05/34d992bf982e4016829b331c5bcaef0d.png",
+      "manual": "https://myusnavee.s3.amazonaws.com/2026/06/16/a70c06d7eeb24f17a0330b66c8666597.pdf"
+    }
+  },
+  {
+    "model": 12601,
+    "name": "NAVEE GT3 Pro (12601)",
+    "firmware": {
+      "changeLog": "General improvements and optimizations., General improvements and optimizations., This update includes general optimizations and experience improvements.",
+      "safe_url": "https://myusnavee.s3.amazonaws.com/2026/08/05/6cb994d50e0d4e44b71cc6be96c0332a.bin",
+      "version": "2.0.4.6",
+      "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2026/06/30/e341ce70c12e4cc2a30d6f80a0425fdc.bin",
+      "mcu_version": "0.0.1.7",
+      "bms_safe_url": "https://myusnavee.s3.amazonaws.com/2026/03/24/8d2af69517db4ec8b0c40138b0980ee8.bin",
+      "bms_version": "3.3.1.1"
+    },
+    "extra": {
+      "imageMin": "https://myusnavee.s3.amazonaws.com/2026/05/18/0561ef105d324a81afb238e1a2a9c59e.png",
+      "imageMax": "https://myusnavee.s3.amazonaws.com/2026/05/18/5c1ec81952784f94a98577bda2dd18dd.png",
+      "manual": "https://myusnavee.s3.amazonaws.com/2026/07/07/2fdb1ffbd10d41a995e52ceecaba0f98.pdf"
+    }
+  },
+  {
+    "model": 12501,
+    "name": "NAVEE ST3 Pro (12501)",
+    "firmware": {
+      "changeLog": "General improvements and optimizations., General improvements and optimizations.",
+      "safe_url": "https://myusnavee.s3.amazonaws.com/2026/08/05/e0dfc69749b14434ba6767e24ee28fd9.bin",
+      "version": "2.0.4.6",
+      "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2026/07/23/3d14a05646914dbaa2dcb1ec7d99d5b6.bin",
+      "mcu_version": "0.0.2.0"
+    },
+    "extra": {
+      "imageMin": "https://myusnavee.s3.amazonaws.com/2026/05/18/826de91116ec44a4a5a50d33adb81c6c.png",
+      "imageMax": "https://myusnavee.s3.amazonaws.com/2026/05/18/d7c71c82bfed42eab02ae3408a3bdf6e.png",
+      "manual": "https://myusnavee.s3.amazonaws.com/2026/07/07/b97e92de470a4632a1ce9a511e7e9ffc.pdf"
+    }
+  },
+  {
+    "model": 12401,
+    "name": "NAVEE NT3 Pro",
+    "firmware": {
+      "changeLog": "General improvements and optimizations., General improvements and optimizations.",
+      "safe_url": "https://myusnavee.s3.amazonaws.com/2026/06/26/4b2270df9b2d456d92ff52abaf3c9fb7.bin",
+      "version": "0.0.0.7",
+      "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2026/06/26/417600b41e12436d90c1357c8c2bead6.bin",
+      "mcu_version": "0.0.0.7"
+    },
+    "extra": {
+      "imageMin": "https://myusnavee.s3.amazonaws.com/2026/06/05/c2265b99e9a24b2c8fa945654abefd5e.png",
+      "imageMax": "https://myusnavee.s3.amazonaws.com/2026/06/05/90f70ac261044f25a57f4d4f0eb09703.png",
+      "manual": "https://myusnavee.s3.amazonaws.com/2026/06/16/c05fed95d0154bf8b9ef4201e4902f65.pdf"
+    }
+  },
+  {
+    "model": 11101,
+    "name": "NAVEE NT5 Turbo",
+    "firmware": {
+      "changeLog": "Optimised the Energy Recovery, Optimised the Energy Recovery, This update includes general optimizations and experience improvements.",
+      "safe_url": "https://myusnavee.s3.amazonaws.com/2026/05/12/3d181af9e14a4d9bbf92aef1c2fc5ffb.bin",
+      "version": "3.0.2.2",
+      "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2026/05/25/1a30cc6d449845969e3c5902fceaa39c.bin",
+      "mcu_version": "0.0.0.7",
+      "bms_safe_url": "https://myusnavee.s3.amazonaws.com/2026/05/08/e692dabe2d3c47fda9e78459d25309e4.bin",
+      "bms_version": "1.0.0.4"
+    },
+    "extra": {
+      "imageMin": "https://myusnavee.s3.amazonaws.com/2026/04/02/ad45e55e7701429db8fbe985beb9f569.png",
+      "imageMax": "https://myusnavee.s3.amazonaws.com/2026/04/02/557a61f0a1254f3b83a1912dc3656e98.png",
+      "manual": "https://myusnavee.s3.amazonaws.com/2026/04/15/e3f72b2b20244f5f9d1da16ad1f87707.pdf"
+    }
+  },
+  {
+    "model": 10701,
+    "name": "NAVEE N65i II (10701)",
+    "firmware": {
+      "changeLog": "General improvements and optimizations., General improvements and optimizations.",
+      "safe_url": "https://myusnavee.s3.amazonaws.com/2026/06/04/d06fb83d37284045b673ff5369445d7e.bin",
+      "version": "2.0.5.9",
+      "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2026/07/08/a3d851d1080046b3822739a304b209c8.bin",
+      "mcu_version": "0.0.0.6"
+    },
+    "extra": {
+      "imageMin": "https://myusnavee.s3.amazonaws.com/2025/12/01/80e9278cce6443aea76a54b0889342d2.png",
+      "imageMax": "https://myusnavee.s3.amazonaws.com/2025/12/01/2593e9bc06ea46878ab122507ef3862b.png",
+      "manual": "https://myusnavee.s3.amazonaws.com/2026/01/19/1b6c5f0647df4a7898a0a6e94923c447.pdf"
+    }
+  },
+  {
+    "model": 10601,
+    "name": "NAVEE E60 Pro (10601)",
+    "firmware": {
+      "changeLog": "This update includes general optimizations and experience improvements., This update includes general optimizations and experience improvements.",
+      "safe_url": "https://myusnavee.s3.amazonaws.com/2026/06/05/8ab19c1d0552477eb0819c3d1f10ac27.bin",
+      "version": "2.0.2.5",
+      "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2026/04/28/a7e4a14657474a348f6793b0f873be2c.bin",
+      "mcu_version": "0.0.0.7"
+    },
+    "extra": {
+      "imageMin": "https://myusnavee.s3.amazonaws.com/2025/11/19/f7ec92b841ce4a748b1d075c2fc0df27.png",
+      "imageMax": "https://myusnavee.s3.amazonaws.com/2025/11/19/da1927079f754bae84eafd1c681fe9cc.png",
+      "manual": "https://myusnavee.s3.amazonaws.com/2026/01/20/546501bb4f8f49ff9ba9595b0ea315e2.pdf"
+    }
+  },
+  {
+    "model": 10501,
+    "name": "NAVEE UT3 Max",
+    "firmware": {
+      "changeLog": "1. Optimized system performance\n2. Improved system stability, 1. Optimized system performance\n2. Improved system stability",
+      "safe_url": "https://myusnavee.s3.amazonaws.com/2026/01/27/b911abaf99db4132bc4963c0a2fe6119.bin",
+      "version": "0.0.0.4",
+      "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2026/01/07/1ee29a5241ed49739463288107557ade.bin",
+      "mcu_version": "0.0.0.5"
+    },
+    "extra": {
+      "imageMin": "https://myusnavee.s3.amazonaws.com/2026/02/03/97e89630b9da4eb6abf9293bda84867a.png",
+      "imageMax": "https://myusnavee.s3.amazonaws.com/2026/02/03/334f89a00b10478883dd1812e69b8be5.png",
+      "manual": "https://myusnavee.s3.amazonaws.com/2026/01/26/9da5e2e8dea947d78c0db338d60c551b.pdf"
+    }
+  },
+  {
+    "model": 10301,
+    "name": "NAVEE E60 Pro",
+    "firmware": {
+      "changeLog": "This update includes general optimizations and experience improvements., This update includes general optimizations and experience improvements.",
+      "safe_url": "https://myusnavee.s3.amazonaws.com/2026/06/05/a698a473147b411f9c5ea49984f30d6c.bin",
+      "version": "2.0.2.5",
+      "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2026/04/28/4b504cec76844dc9a862859f25c88328.bin",
+      "mcu_version": "0.0.0.7"
+    },
+    "extra": {
+      "imageMin": "https://myusnavee.s3.amazonaws.com/2025/11/18/eddfc1d846b546c4825205ad9f1cafd0.png",
+      "imageMax": "https://myusnavee.s3.amazonaws.com/2025/11/18/1839812effd54f2f901ba63a670c85a3.png",
+      "manual": "https://myusnavee.s3.amazonaws.com/2026/01/20/a013905ad1704bd3a7d3cf2cf5c52691.pdf"
+    }
+  },
+  {
+    "model": 10201,
+    "name": "NAVEE V45i",
+    "firmware": {
+      "changeLog": "General improvements and optimizations., General improvements and optimizations.",
+      "safe_url": "https://myusnavee.s3.amazonaws.com/2026/06/23/73dc57343e3a4b24910e887483147923.bin",
+      "version": "0.0.0.5",
+      "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2026/06/27/eeab120a89ad4f1996ef720a60a8ef1f.bin",
+      "mcu_version": "0.0.0.5"
+    },
+    "extra": {
+      "imageMin": "https://myusnavee.s3.amazonaws.com/2025/11/27/efcf399c885f43b3a0661eaa89bdcca2.png",
+      "imageMax": "https://myusnavee.s3.amazonaws.com/2025/11/28/5c0ea739db574097b7d9c681877258e0.png",
+      "manual": "https://myusnavee.s3.amazonaws.com/2026/01/20/3692e6df30e34040b2a2db7ca50b358a.pdf"
+    }
+  },
+  {
+    "model": 10101,
+    "name": "NAVEE E20 Lite",
+    "firmware": {
+      "changeLog": "This update includes general optimizations and experience improvements., This update includes general optimizations and experience improvements., 1. Optimized system performance\n2. Improved system stability",
+      "safe_url": "https://myusnavee.s3.amazonaws.com/2026/06/04/ed3035ab6067424b9eb21d297fb0a420.bin",
+      "version": "0.0.0.6",
+      "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2026/05/27/d6ab4e7ae8844d088de43717e05e3a3e.bin",
+      "mcu_version": "0.0.0.4",
+      "bms_safe_url": "https://myusnavee.s3.amazonaws.com/2025/10/29/e25b48f32108456ebe34e3b88542e2f4.bin",
+      "bms_version": "4.0.0.0"
+    },
+    "extra": {
+      "imageMin": "https://myusnavee.s3.amazonaws.com/2025/11/14/51d5d3061fc0402e97c49eee262c49ad.png",
+      "imageMax": "https://myusnavee.s3.amazonaws.com/2025/11/14/164c936542544ccba52bb6bc6d81c0a3.png",
+      "manual": "https://myusnavee.s3.amazonaws.com/2026/01/20/b6e9298d5d0f4808a64b6f7ea3e21d36.pdf"
+    }
+  },
+  {
+    "model": 10001,
+    "name": "NAVEE E45 Pro (10001)",
+    "firmware": {
+      "changeLog": "This update includes general optimizations and experience improvements., This update includes general optimizations and experience improvements.",
+      "safe_url": "https://myusnavee.s3.amazonaws.com/2026/05/22/d55f2f01261a477997f195bee35122d4.bin",
+      "version": "2.0.2.5",
+      "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2026/04/28/d938b4e10d534bbaab34ae31d0823627.bin",
+      "mcu_version": "0.0.0.7"
+    },
+    "extra": {
+      "imageMin": "https://myusnavee.s3.amazonaws.com/2025/11/18/08ae0ed8fde74cf7829d52668e0054a7.png",
+      "imageMax": "https://myusnavee.s3.amazonaws.com/2025/11/18/70acc2ecff7c4ccfb7b1e18c005d6c68.png",
+      "manual": "https://myusnavee.s3.amazonaws.com/2026/01/20/c4498965ba234f1d85ba44a0c6b4f160.pdf"
+    }
+  },
+  {
+    "model": 9601,
+    "name": "NAVEE UT5 Ultra X",
+    "firmware": {
+      "changeLog": "This update includes general optimizations and experience improvements., This update includes general optimizations and experience improvements.",
+      "safe_url": "https://myusnavee.s3.amazonaws.com/2026/05/23/b5945280aa194abdb3695c539601b36a.bin",
+      "version": "0.0.3.0",
+      "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2026/05/18/4b163e1a228640b8907d2993c8411849.bin",
+      "mcu_version": "0.0.1.9"
+    },
+    "extra": {
+      "imageMin": "https://myusnavee.s3.amazonaws.com/2025/11/24/333c9ff3c04046eb982ddad22b877cf7.png",
+      "imageMax": "https://myusnavee.s3.amazonaws.com/2025/11/24/94833bb0cca549209df6057e9b835902.png",
+      "manual": "https://myusnavee.s3.amazonaws.com/2026/01/19/84df76abbfe847c9b5a00db57c8a26ea.pdf"
+    }
+  },
+  {
+    "model": 9401,
+    "name": "NAVEE NT5 Ultra",
+    "firmware": {
+      "changeLog": "Optimised the Energy Recovery, Optimised the Energy Recovery",
+      "safe_url": "https://myusnavee.s3.amazonaws.com/2026/05/12/feafefc1cd2f4018bd6bc052afad3050.bin",
+      "version": "3.0.2.2",
+      "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2026/05/25/7315425de634459eb7c103ac50750034.bin",
+      "mcu_version": "0.0.0.5"
+    },
+    "extra": {
+      "imageMin": "https://myusnavee.s3.amazonaws.com/2026/04/02/fbb3a01f3ca9497595ec0d5eeaba3931.png",
+      "imageMax": "https://myusnavee.s3.amazonaws.com/2026/04/02/5fb723d9957d4c5b9fc9f060da8ef7e2.png",
+      "manual": "https://myusnavee.s3.amazonaws.com/2026/04/15/56147283d263495282ba2d261f48cf2f.pdf"
+    }
+  },
+  {
+    "model": 9201,
+    "name": "NAVEE NT5 Max+",
+    "firmware": {
+      "changeLog": "Optimised the Energy Recovery, Optimised the Energy Recovery, This update includes general optimizations and experience improvements.",
+      "safe_url": "https://myusnavee.s3.amazonaws.com/2026/05/28/bac751cb7dde4ecdae379ab5949c260b.bin",
+      "version": "3.0.2.2",
+      "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2026/05/25/57f4f4d148f44461bb701ce9153c7735.bin",
+      "mcu_version": "0.0.0.7",
+      "bms_safe_url": "https://myusnavee.s3.amazonaws.com/2026/05/08/076465af46f34d82a228092aa1ededc0.bin",
+      "bms_version": "1.0.0.4"
+    },
+    "extra": {
+      "imageMin": "https://myusnavee.s3.amazonaws.com/2026/04/02/78e7ae8d061940498f45dd667fc16717.png",
+      "imageMax": "https://myusnavee.s3.amazonaws.com/2026/04/02/e357634315b14e7d9355e185735251df.png",
+      "manual": "https://myusnavee.s3.amazonaws.com/2026/04/15/904b5784c9bc437280b43d11cc757182.pdf"
+    }
+  },
+  {
+    "model": 9101,
+    "name": "NAVEE E25 Go",
+    "firmware": {
+      "changeLog": "This update includes general optimizations and experience improvements., This update includes general optimizations and experience improvements., 1. Optimized system performance\n2. Improved system stability",
+      "safe_url": "https://myusnavee.s3.amazonaws.com/2026/06/04/2d83974667744790811bf2425afe3064.bin",
+      "version": "0.0.0.6",
+      "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2026/05/27/0c2527212e7449539a36e80851ba3f3f.bin",
+      "mcu_version": "0.0.0.4",
+      "bms_safe_url": "https://myusnavee.s3.amazonaws.com/2025/08/08/157a147d6ec348a699f0ea975affe9b0.bin",
+      "bms_version": "3.0.0.5"
+    },
+    "extra": {
+      "imageMin": "https://myusnavee.s3.amazonaws.com/2025/11/14/f3a9d1e8777541c5a9ea113cf34f9002.png",
+      "imageMax": "https://myusnavee.s3.amazonaws.com/2025/11/14/fe6e7e93418b4703855900c2afcc2e2b.png",
+      "manual": "https://myusnavee.s3.amazonaws.com/2026/01/20/2941c493dadf4a2c82d74984d3b8e5fc.pdf"
+    }
+  },
+  {
+    "model": 8901,
+    "name": "NAVEE UT5 Max",
+    "firmware": {
+      "changeLog": "General improvements and optimizations., General improvements and optimizations.",
+      "safe_url": "https://myusnavee.s3.amazonaws.com/2026/05/26/d2f38a127760472fbaeb03abc6e5f95b.bin",
+      "version": "0.0.3.0",
+      "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2026/08/31/49798714a1e440f096f4b272aaa661ad.bin",
+      "mcu_version": "0.0.1.3"
+    },
+    "extra": {
+      "imageMin": "https://myusnavee.s3.amazonaws.com/2025/11/24/4cdcdc09a8354524b6216245b42463ec.png",
+      "imageMax": "https://myusnavee.s3.amazonaws.com/2025/11/24/f03a49b91a88435792d2c70a2331887c.png",
+      "manual": "https://myusnavee.s3.amazonaws.com/2026/01/19/83f209a5b34a449dac57f16df0b86dfa.pdf"
+    }
+  },
+  {
+    "model": 7801,
+    "name": "NAVEE ST5 Max",
+    "firmware": {
+      "changeLog": "General improvements and optimizations., This update brings refined improvements and enhanced experience. Update to enjoy the vehicle at its best.",
+      "safe_url": "https://myusnavee.s3.amazonaws.com/2026/08/04/d734655381f0418eab87b811136a1345.bin",
+      "version": "0.0.2.4",
+      "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2026/03/30/bac267a099714a45a64ad188332259cc.bin",
+      "mcu_version": "0.0.0.9"
+    },
+    "extra": {
+      "imageMin": "https://myusnavee.s3.amazonaws.com/2025/08/13/09b289b924814bddb0959755014ed422.png",
+      "imageMax": "https://myusnavee.s3.amazonaws.com/2025/08/13/2166d5c928ff414db78f015beff05dba.png",
+      "manual": "https://myusnavee.s3.amazonaws.com/2025/10/20/a5c0528d14e0470ab953ea3863e5a72e.pdf"
+    }
+  },
+  {
+    "model": 4901,
+    "name": "NAVEE ST5 Pro",
+    "firmware": {
+      "changeLog": "General improvements and optimizations., This update brings refined improvements and enhanced experience. Update to enjoy the vehicle at its best.",
+      "safe_url": "https://myusnavee.s3.amazonaws.com/2026/08/04/dcf142cafb1141709581f43fcb66492b.bin",
+      "version": "0.0.2.4",
+      "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2026/03/30/d28fc7448497443d927e4664e193dec2.bin",
+      "mcu_version": "0.0.0.9"
+    },
+    "extra": {
+      "imageMin": "https://myusnavee.s3.amazonaws.com/2025/08/13/aaa972b574594d0ab74b6e7c7d4c0943.png",
+      "imageMax": "https://myusnavee.s3.amazonaws.com/2025/08/13/15864de4e99145858a44ac22df43813b.png",
+      "manual": "https://myusnavee.s3.amazonaws.com/2025/10/20/559c1a0e1c164ec899e663625aefe9a6.pdf"
     }
   }
 ]

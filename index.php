@@ -36,7 +36,7 @@ $models = [
     ['n' => '6 Lite',         'mfr' => 'LEQI',      'ok' => true,  'con' => 'M8'],
     ['n' => '6 Pro',          'mfr' => 'LEQI',      'ok' => false, 'con' => 'M8'],
     ['n' => '6 Max',          'mfr' => 'LEQI',      'ok' => false, 'con' => 'M8'],
-    ['n' => '6 Ultra',        'mfr' => 'LEQI',      'ok' => false, 'con' => 'M8'],
+    ['n' => '6 Ultra',        'mfr' => 'LEQI',      'ok' => false, 'con' => 'SWD'],
     ['n' => '3 Lite',         'mfr' => 'Brightway', 'ok' => false, 'con' => 'M7'],
     ['n' => '4 Lite 2nd Gen', 'mfr' => 'LEQI',      'ok' => false, 'con' => 'M8'],
 ];
@@ -114,6 +114,7 @@ $t = [
     ],
     'sec_help'    => 'Häufige Probleme',
     'faq' => [
+        ['q' => 'Funktioniert der Xiaomi 6 Ultra und wie?', 'a' => 'Ja, aber nicht über das UART-Kabel. Ein Community-Release (32 km/h, 1 km/h Start, Overspeed-Bremse aus) wird per ST-Link installiert: Flash des LKS32MC07x sichern, mit BWPatcher patchen und zurückflashen. Schritte und bekannte Probleme stehen im Hardware-Guide, Tab "6 Ultra (ST-Link)".'],
         ['q' => 'Fortschritt bleibt bei 0%',            'a' => 'BW Flasher neu starten. Anderen USB-Port und USB-Kabel (z. B. USB-A-zu-USB-C oder USB-C-zu-USB-C) versuchen. Sicherstellen, dass der Roller an ist. FTDI-Treiber neu installieren.'],
         ['q' => 'Ungültige Firmware-Datei',             'a' => 'Nur die MCU-Firmware von mi-fw-info verwenden. Das vollständige Paket oder die BLE-Datei funktioniert nicht.'],
         ['q' => 'Fortschritt stockt bei 5% oder 45%',   'a' => 'Anderen USB-Port, USB-Kabel (z. B. USB-A-zu-USB-C oder USB-C-zu-USB-C) oder einen USB-Hub dazwischenschalten.'],
@@ -203,6 +204,7 @@ $t = [
     ],
     'sec_help'    => 'Common Issues',
     'faq' => [
+        ['q' => 'Does the Xiaomi 6 Ultra work, and how?', 'a' => 'Yes, but not over the UART cable. A community release (32 km/h, 1 km/h start, overspeed brake off) is installed with an ST-Link: dump the LKS32MC07x flash, patch it with BWPatcher and flash it back. Steps and known problems are in the Hardware Guide, tab "6 Ultra (ST-Link)".'],
         ['q' => 'Progress stuck at 0%',        'a' => 'Restart BW Flasher. Try a different USB port and USB cable (e.g., USB-A to USB-C or USB-C to USB-C). Make sure the scooter is on. Reinstall the FTDI driver.'],
         ['q' => 'Invalid Firmware File',        'a' => 'Only use the MCU firmware from mi-fw-info. The full package or BLE file will not work.'],
         ['q' => 'Progress stuck at 5% or 45%', 'a' => 'Try a different USB port, USB cable (e.g., USB-A to USB-C or USB-C to USB-C), or add a USB hub between the adapter and PC.'],
@@ -292,6 +294,7 @@ $t = [
     ],
     'sec_help'    => 'Częste problemy',
     'faq' => [
+        ['q' => 'Czy Xiaomi 6 Ultra działa i jak?', 'a' => 'Tak, ale nie kablem UART. Wydanie społeczności (32 km/h, start od 1 km/h, wyłączony hamulec przekroczenia prędkości) instaluje się przez ST-Link: zrzut flash LKS32MC07x, modyfikacja w BWPatcher i wgranie z powrotem. Kroki i znane problemy są w przewodniku sprzętowym, zakładka "6 Ultra (ST-Link)".'],
         ['q' => 'Postęp utknął na 0%',           'a' => 'Uruchom ponownie BW Flasher. Spróbuj innego portu USB i kabla USB (np. USB-A na USB-C lub USB-C na USB-C). Upewnij się, że hulajnoga jest włączona. Przeinstaluj sterownik FTDI.'],
         ['q' => 'Nieprawidłowy plik firmware',    'a' => 'Używaj tylko firmware MCU z mi-fw-info. Pełna paczka ani plik BLE nie zadziałają.'],
         ['q' => 'Postęp utknął na 5% lub 45%',   'a' => 'Spróbuj innego portu USB, kabla USB (np. USB-A na USB-C lub USB-C na USB-C) lub dodaj hub USB między adapterem a komputerem.'],

@@ -300,6 +300,7 @@ $scooterOptions = getScooterOptions();
           <button class="description-nav-item" data-tab="specs" type="button"><?= __('tab_specs') ?></button>
           <button class="description-nav-item" data-tab="mistakes" type="button"><?= __('tab_mistakes') ?></button>
           <button class="description-nav-item" data-tab="kompatibilitaet" type="button"><?= __('tab_compat') ?></button>
+          <button class="description-nav-item" data-tab="ultra6" type="button"><?= __('tab_ultra6') ?></button>
           <button class="description-nav-item" data-tab="faq" type="button"><?= __('tab_faq') ?></button>
           <button class="description-nav-item" data-tab="hinweise" type="button"><?= __('tab_hints') ?></button>
         </nav>
@@ -480,15 +481,19 @@ $scooterOptions = getScooterOptions();
                 <tr>
                   <td class="compat-model">
                     <?= sanitize($m['name']) ?>
-                    <?php if (!empty($m['testing'])): ?>
+                    <?php if (!empty($m['stlink'])): ?>
+                      <small style="color: #38bdf8; display: block; font-weight: 500;">(<?= __('model_6ultra_note') ?>)</small>
+                    <?php elseif (!empty($m['testing'])): ?>
                       <small style="color: #fbbf24; display: block; font-weight: 500;">(<?= __('model_6_testing_note') ?>)</small>
-                    <?php elseif (in_array($m['name'], ['Xiaomi Scooter 6 Pro', 'Xiaomi Scooter 6 Max', 'Xiaomi Scooter 6 Ultra'], true)): ?>
+                    <?php elseif (in_array($m['name'], ['Xiaomi Scooter 6 Pro', 'Xiaomi Scooter 6 Max'], true)): ?>
                       <small style="color: var(--text-muted); display: block;">(<?= __('model_6_unsupported_note') ?>)</small>
                     <?php endif; ?>
                   </td>
                   <td class="compat-type-m8">M8 MALE</td>
-                  <td class="compat-type-<?= !empty($m['testing']) ? 'warning' : ($m['flashable'] ? 'yes' : 'no') ?>">
-                    <?php if (!empty($m['testing'])): ?>
+                  <td class="compat-type-<?= !empty($m['stlink']) ? 'stlink' : (!empty($m['testing']) ? 'warning' : ($m['flashable'] ? 'yes' : 'no')) ?>">
+                    <?php if (!empty($m['stlink'])): ?>
+                      &#x1F50C; <?= __('flashable_stlink') ?>
+                    <?php elseif (!empty($m['testing'])): ?>
                       &#x26A0;&#xFE0F; <?= __('flashable_testing') ?>
                     <?php elseif ($m['flashable']): ?>
                       &#x2705; <?= __('flashable_yes') ?>
@@ -594,6 +599,47 @@ $scooterOptions = getScooterOptions();
             <p style="margin-top: 16px; font-size: 13px; color: var(--text-muted);"><?= __('compat_os') ?></p>
           </div>
 
+          <!-- TAB 4b: XIAOMI 6 ULTRA VIA ST-LINK -->
+          <div id="tab-ultra6" class="desc-tab">
+            <h3><?= __('ultra6_title') ?></h3>
+            <p><?= __('ultra6_intro') ?></p>
+
+            <h4 class="ultra6-h4"><?= __('ultra6_steps_title') ?></h4>
+            <ol class="ultra6-steps">
+              <li><?= __('ultra6_s1') ?></li>
+              <li><?= __('ultra6_s2') ?></li>
+              <li><?= __('ultra6_s3') ?></li>
+              <li><?= __('ultra6_s4') ?></li>
+              <li><?= __('ultra6_s5') ?></li>
+            </ol>
+
+            <div class="ultra6-links">
+              <a href="https://github.com/dnandha/stlink-lks32" target="_blank" rel="noopener" class="btn btn-secondary"><?= __('ultra6_link_guide') ?></a>
+              <a href="https://bw-patcher.streamlit.app/" target="_blank" rel="noopener" class="btn btn-secondary"><?= __('ultra6_link_patcher') ?></a>
+            </div>
+
+            <div class="ultra6-box ultra6-box-info" role="note">
+              <p class="ultra6-box-title"><?= __('ultra6_facts_title') ?></p>
+              <ul>
+                <li><?= __('ultra6_f1') ?></li>
+                <li><?= __('ultra6_f2') ?></li>
+                <li><?= __('ultra6_f3') ?></li>
+              </ul>
+            </div>
+
+            <div class="ultra6-box ultra6-box-caution" role="note">
+              <p class="ultra6-box-title"><?= __('ultra6_caution_title') ?></p>
+              <p><?= __('ultra6_c_intro') ?></p>
+              <ul>
+                <li><?= __('ultra6_c1') ?></li>
+                <li><?= __('ultra6_c2') ?></li>
+                <li><?= __('ultra6_c3') ?></li>
+                <li><?= __('ultra6_c4') ?></li>
+              </ul>
+              <p class="ultra6-box-note"><?= __('ultra6_c_note') ?></p>
+            </div>
+          </div>
+
           <!-- TAB 5: FAQ -->
           <div id="tab-faq" class="desc-tab">
             <h3><?= __('faq_title') ?></h3>
@@ -676,6 +722,16 @@ $scooterOptions = getScooterOptions();
                 </summary>
                 <div style="margin-top: 12px; font-size: 14px; color: var(--text-secondary); line-height: 1.6;">
                   <?= __('faq_a8') ?>
+                </div>
+              </details>
+
+              <details style="background: var(--bg-card); padding: 16px 20px; border-radius: var(--radius-md); border: 1px solid var(--border-light); cursor: pointer;">
+                <summary style="font-weight: 600; font-size: 16px; color: var(--text-primary); outline: none; list-style: none; display: flex; justify-content: space-between; align-items: center;">
+                  <?= __('faq_q9') ?>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:20px;height:20px;"><polyline points="6 9 12 15 18 9"/></svg>
+                </summary>
+                <div style="margin-top: 12px; font-size: 14px; color: var(--text-secondary); line-height: 1.6;">
+                  <?= __('faq_a9') ?>
                 </div>
               </details>
 

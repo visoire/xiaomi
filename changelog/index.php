@@ -34,7 +34,7 @@ $tx = [
         'btn_back' => 'Zurück zur Anleitung',
         'badge_latest' => 'Neueste Version',
         'title' => 'Changelog & <span class="accent">Updates</span>',
-        'subtitle' => 'Detaillierte Übersicht aller technischen Neuerungen, Engine-Upgrades (bw-flasher 0.7.1, bw-patcher Master), Protokoll-Anpassungen und Support für Xiaomi 6, 6 Lite & 4 Ultra.',
+        'subtitle' => 'Detaillierte Übersicht aller technischen Neuerungen, Engine-Upgrades (bw-flasher 0.7.1, bw-patcher Master), Protokoll-Anpassungen und Support für Xiaomi 6, 6 Lite, 4 Ultra & 6 Ultra (ST-Link).',
         'foot_disc' => 'Nur für Bildungszwecke. Modifikationen erlöschen Straßenzulassung und Versicherungsschutz.',
         'credit_scooterteam' => 'Tools und originaler Guide von',
         'credit_bastelpichi' => 'Zusätzliche Ressourcen und Wiki von',
@@ -51,7 +51,7 @@ $tx = [
         'btn_back' => 'Back to Tutorial',
         'badge_latest' => 'Latest Release',
         'title' => 'Changelog & <span class="accent">Updates</span>',
-        'subtitle' => 'Detailed overview of technical modifications, core engine upgrades (bw-flasher 0.7.1, bw-patcher Master), protocol fixes, and Xiaomi 6, 6 Lite & 4 Ultra support.',
+        'subtitle' => 'Detailed overview of technical modifications, core engine upgrades (bw-flasher 0.7.1, bw-patcher Master), protocol fixes, and Xiaomi 6, 6 Lite, 4 Ultra & 6 Ultra (ST-Link) support.',
         'foot_disc' => 'For educational purposes only. Modifications void road approval and insurance.',
         'credit_scooterteam' => 'Tools and original guide by',
         'credit_bastelpichi' => 'Additional resources and wiki by',
@@ -68,7 +68,7 @@ $tx = [
         'btn_back' => 'Powrót do instrukcji',
         'badge_latest' => 'Najnowsza wersja',
         'title' => 'Dziennik zmian i <span class="accent">aktualizacje</span>',
-        'subtitle' => 'Szczegółowy przegląd modyfikacji technicznych, uaktualnień silnika (bw-flasher 0.7.1, bw-patcher Master), protokołów i obsługi Xiaomi 6, 6 Lite oraz 4 Ultra.',
+        'subtitle' => 'Szczegółowy przegląd modyfikacji technicznych, uaktualnień silnika (bw-flasher 0.7.1, bw-patcher Master), protokołów i obsługi Xiaomi 6, 6 Lite, 4 Ultra oraz 6 Ultra (ST-Link).',
         'foot_disc' => 'Wyłącznie do celów edukacyjnych. Modyfikacje unieważniają homologację i ubezpieczenie.',
         'credit_scooterteam' => 'Narzędzia i oryginalna instrukcja od',
         'credit_bastelpichi' => 'Dodatkowe zasoby i wiki od',
@@ -660,7 +660,7 @@ footer {
   <section class="hero">
     <div class="eyebrow">
       <span style="width: 6px; height: 6px; border-radius: 50%; background: var(--primary);"></span>
-      <?= e($tx[$lang]['badge_latest']) ?>: bw-flasher 0.7.1 - <?= $L('Plaintext LEQI & Stabilitäts-Upgrade', 'Plaintext LEQI & Stability Upgrade', 'Obsługa Plaintext LEQI i uaktualnienie stabilności') ?>
+      <?= e($tx[$lang]['badge_latest']) ?>: Xiaomi 6 Ultra - <?= $L('ST-Link Community-Release', 'ST-Link Community Release', 'wydanie społeczności przez ST-Link') ?>
     </div>
     <h1><?= $tx[$lang]['title'] ?></h1>
     <p><?= e($tx[$lang]['subtitle']) ?></p>
@@ -674,8 +674,36 @@ footer {
 
   <div class="timeline">
 
-    <!-- RELEASE 2026-10-02: bw-patcher 1.1.6, NGFW, dashboard serial, setup mode -->
+    <!-- RELEASE 2026-11-30: Xiaomi 6 Ultra via ST-Link -->
     <article class="release-card featured">
+      <header class="release-header">
+        <div class="release-title-group">
+          <div class="release-title-row">
+            <span class="release-version"><?= $L('Xiaomi 6 Ultra: ST-Link Community-Release (Black Friday 2026)', 'Xiaomi 6 Ultra: ST-Link Community Release (Black Friday 2026)', 'Xiaomi 6 Ultra: wydanie społeczności przez ST-Link (Black Friday 2026)') ?></span>
+          </div>
+          <span class="release-date">ScooterTeam &amp; visoire · 2026-11-30</span>
+        </div>
+        <div class="release-links">
+          <a href="/xiaomi/hardware/" class="btn-gh"><?= $L('Hardware-Guide öffnen', 'Open Hardware Guide', 'Otwórz przewodnik sprzętowy') ?></a>
+          <a href="https://github.com/dnandha/stlink-lks32" target="_blank" rel="noopener" class="btn-gh">stlink-lks32 ↗</a>
+        </div>
+      </header>
+      <div class="change-section">
+        <h3><span class="dot"></span><?= $L('Änderungen', 'Changes', 'Zmiany') ?></h3>
+        <ul class="change-list">
+          <li><strong><?= $L('Neues Community-Release', 'New community release', 'Nowe wydanie społeczności') ?>:</strong> <?= $L('Xiaomi Electric Scooter 6 Ultra mit 32 km/h, 1 km/h Startgeschwindigkeit und deaktivierter Overspeed-Bremse.', 'Xiaomi Electric Scooter 6 Ultra with 32 km/h, 1 km/h start speed and the overspeed brake disabled.', 'Xiaomi Electric Scooter 6 Ultra z 32 km/h, prędkością startową 1 km/h i wyłączonym hamulcem przekroczenia prędkości.') ?></li>
+          <li><strong><?= $L('Verfahren', 'Procedure', 'Procedura') ?>:</strong> <?= $L('Per ST-Link über SWD, nicht über das UART-Kabel. Flash des LKS32MC07x sichern (ST-Link-LKS32-Anleitung), mit BWPatcher patchen, auf demselben Weg zurückflashen.', 'Over SWD with an ST-Link, not over the UART cable. Dump the LKS32MC07x flash (ST-Link LKS32 guide), patch with BWPatcher, flash back the same way.', 'Przez SWD za pomocą ST-Link, nie kablem UART. Zrzut flash LKS32MC07x (instrukcja ST-Link LKS32), modyfikacja w BWPatcher, wgranie tą samą drogą.') ?></li>
+          <li><strong><?= $L('Hardware-Guide', 'Hardware Guide', 'Przewodnik sprzętowy') ?>:</strong> <?= $L('Neuer Tab "6 Ultra (ST-Link)" mit Ablauf, Testerberichten und FAQ-Eintrag. Kompatibilitätsliste zeigt den 6 Ultra jetzt als ST-Link (SWD).', 'New tab "6 Ultra (ST-Link)" with procedure, tester reports and a FAQ entry. The compatibility list now shows the 6 Ultra as ST-Link (SWD).', 'Nowa zakładka "6 Ultra (ST-Link)" z procedurą, zgłoszeniami testerów i wpisem FAQ. Lista kompatybilności pokazuje 6 Ultra jako ST-Link (SWD).') ?></li>
+          <li><strong><?= $L('Testerberichte', 'Tester reports', 'Zgłoszenia testerów') ?>:</strong> <?= $L('Der 6 Ultra hat laut Tester keinen Leseschutz. Bei 5V-Verbindungsproblemen 3,3V probieren. Ein Leseschutz bei 6 Pro und 6 Max ist gemeldet, aber nicht belegt.', 'According to the tester the 6 Ultra has no read protection. If 5V does not connect, try 3.3V. A read protection on the 6 Pro and 6 Max was reported but is not proven.', 'Według testera 6 Ultra nie ma blokady odczytu. Jeśli 5V nie łączy, spróbuj 3,3V. Blokada odczytu w 6 Pro i 6 Max została zgłoszona, ale nie jest potwierdzona.') ?></li>
+          <li><strong><?= $L('Nicht belegt (Vorsicht)', 'Not proven (caution)', 'Niepotwierdzone (ostrożnie)') ?>:</strong> <?= $L('Gemeldete pyOCD-Fehler "Get IDCODE error" und "Target not detected" an einem 6 Ultra. Ursache unbestätigt, mögliche Prüfungen sind im Tab als nicht bestätigt gekennzeichnet.', 'Reported pyOCD errors "Get IDCODE error" and "Target not detected" on a 6 Ultra. Cause unconfirmed, possible checks are marked as unconfirmed in the tab.', 'Zgłoszone błędy pyOCD "Get IDCODE error" i "Target not detected" na 6 Ultra. Przyczyna niepotwierdzona, możliwe sprawdzenia są w zakładce oznaczone jako niepotwierdzone.') ?></li>
+          <li><strong><?= $L('Firmware-Katalog', 'Firmware catalog', 'Katalog firmware') ?>:</strong> <?= $L('mcu/fw/data.json mit mi-fw-info abgeglichen (93 Eintr&auml;ge, u. a. Xiaomi 6 Essential). Ein 6 Ultra ist dort nicht gelistet.', 'mcu/fw/data.json synced with mi-fw-info (93 entries, including Xiaomi 6 Essential). No 6 Ultra is listed there.', 'mcu/fw/data.json zsynchronizowany z mi-fw-info (93 wpisy, m.in. Xiaomi 6 Essential). 6 Ultra nie jest tam wymieniony.') ?></li>
+          <li><strong>Patcher:</strong> <?= $L('Der Web-Patcher dieser Seite bietet noch kein 6-Ultra-Modell. Hinweistext zu 6 Pro / 6 Max / 6 Ultra aktualisiert.', 'The web patcher of this site does not offer a 6 Ultra model yet. Notice text for 6 Pro / 6 Max / 6 Ultra updated.', 'Web patcher tej strony nie oferuje jeszcze modelu 6 Ultra. Zaktualizowano komunikat dla 6 Pro / 6 Max / 6 Ultra.') ?></li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- RELEASE 2026-10-02: bw-patcher 1.1.6, NGFW, dashboard serial, setup mode -->
+    <article class="release-card">
       <header class="release-header">
         <div class="release-title-group">
           <div class="release-title-row">
