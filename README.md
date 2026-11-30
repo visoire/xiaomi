@@ -113,7 +113,7 @@ xiaomi/
 │   └── patch.php               # Web patcher endpoint
 │
 ├── mcu/                        # Firmware metadata & binary catalog
-│   ├── fw/data.json            # Central registry of 70+ scooter models & checksums
+│   ├── fw/data.json            # Central registry of 90+ scooter models & checksums
 │   ├── fetch_info.php          # Firmware information API endpoint
 │   └── version_check.php       # Update validation
 │
