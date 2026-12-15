@@ -190,6 +190,18 @@ Reported by testers: the 6 Ultra has no read protection. A read protection on th
 
 ---
 
+## 🌐 GitHub Pages
+
+The guide pages (home, hardware guide, changelog, flasher, firmware list) are published as a static site: `https://visoire.github.io/xiaomi/`. `tools/build_pages.py` renders the PHP pages in English, German and Polish with PHP and Python and writes them to `_site/`. The workflow `.github/workflows/pages.yml` runs this on every push to `main`.
+
+One-time setup: Repository Settings, Pages, Source: "GitHub Actions".
+
+Not available on static hosting: patcher, setup wizard and NGFW patcher (they need PHP and Python on a server, the pages show a notice with a link to the BW Patcher web app) and the live firmware lookup in the firmware list (it falls back to the stored data). Download links to `*.zip` files do not work, because zip files are excluded from the repository.
+
+Local build: `python3 tools/build_pages.py _site` (needs `php` on the PATH).
+
+---
+
 ## 🔌 Hardware Requirements & Wiring
 
 1. **USB to UART Adapter:**  
