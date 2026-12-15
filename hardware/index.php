@@ -485,7 +485,7 @@ $scooterOptions = getScooterOptions();
                       <small style="color: #38bdf8; display: block; font-weight: 500;">(<?= __('model_6ultra_note') ?>)</small>
                     <?php elseif (!empty($m['testing'])): ?>
                       <small style="color: #fbbf24; display: block; font-weight: 500;">(<?= __('model_6_testing_note') ?>)</small>
-                    <?php elseif (in_array($m['name'], ['Xiaomi Scooter 6 Pro', 'Xiaomi Scooter 6 Max'], true)): ?>
+                    <?php elseif ($m['name'] === 'Xiaomi Scooter 6 Pro'): ?>
                       <small style="color: var(--text-muted); display: block;">(<?= __('model_6_unsupported_note') ?>)</small>
                     <?php endif; ?>
                   </td>
@@ -614,14 +614,18 @@ $scooterOptions = getScooterOptions();
             </ol>
 
             <div class="ultra6-links">
-              <a href="https://github.com/dnandha/stlink-lks32" target="_blank" rel="noopener" class="btn btn-secondary"><?= __('ultra6_link_guide') ?></a>
+              <a href="https://dnandha.github.io/stlink-lks32/" target="_blank" rel="noopener" class="btn btn-secondary"><?= __('ultra6_link_guide') ?></a>
+              <a href="https://github.com/dnandha/stlink-lks32" target="_blank" rel="noopener" class="btn btn-secondary"><?= __('ultra6_link_repo') ?></a>
               <a href="https://bw-patcher.streamlit.app/" target="_blank" rel="noopener" class="btn btn-secondary"><?= __('ultra6_link_patcher') ?></a>
+              <a href="https://wiki.bastelpichi.de/6ultra-6max" target="_blank" rel="noopener" class="btn btn-secondary"><?= __('ultra6_link_wiki') ?></a>
+              <a href="https://www.tiktok.com/@scooterteamofficial/video/7719260549359471874" target="_blank" rel="noopener" class="btn btn-secondary"><?= __('ultra6_link_video') ?></a>
             </div>
 
             <div class="ultra6-box ultra6-box-info" role="note">
               <p class="ultra6-box-title"><?= __('ultra6_facts_title') ?></p>
               <ul>
                 <li><?= __('ultra6_f1') ?></li>
+                <li><?= __('ultra6_f_max') ?></li>
                 <li><?= __('ultra6_f2') ?></li>
                 <li><?= __('ultra6_f3') ?></li>
               </ul>

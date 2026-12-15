@@ -32,7 +32,7 @@ function getScooterOptions(): array
             ['name' => 'Xiaomi Scooter 6', 'flashable' => false, 'testing' => true],
             ['name' => 'Xiaomi Scooter 6 Lite', 'flashable' => false, 'testing' => true],
             ['name' => 'Xiaomi Scooter 6 Pro', 'flashable' => false, 'testing' => true],
-            ['name' => 'Xiaomi Scooter 6 Max', 'flashable' => false],
+            ['name' => 'Xiaomi Scooter 6 Max', 'flashable' => false, 'stlink' => true],
             ['name' => 'Xiaomi Scooter 6 Ultra', 'flashable' => false, 'stlink' => true],
         ],
     ];

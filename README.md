@@ -168,22 +168,25 @@ Runs entirely inside client browsers via Web Serial API:
 | **Xiaomi Scooter 6** | LEQI | Julet 5-Pin M8 Male | Web Serial / Python | ⚠️ Experimental |
 | **Xiaomi Scooter 6 Lite** | LEQI | Julet 5-Pin M8 Male | Web Serial / Python | ⚠️ Experimental |
 | **Xiaomi Scooter 6 Pro** | LEQI | Julet 5-Pin M8 Male | Web Serial / Python | ⚠️ Experimental |
+| **Xiaomi Scooter 6 Max** | LEQI | SWD pads on controller board | ST-Link (SWD) + BWPatcher | ⚠️ Community release (tester report: same procedure as 6 Ultra works) |
 | **Xiaomi Scooter 6 Ultra** | LEQI | SWD pads on controller board | ST-Link (SWD) + BWPatcher | ⚠️ Community release (32 km/h, 1 km/h start, overspeed brake off) |
 | **Xiaomi Scooter 42 / 43 (Navee)** | Brightway/Navee | Julet 5-Pin M7 Male | Web Serial / Python | ✅ Verified (Error 43 Fix) |
 | **Xiaomi Scooter 4 Pro (1st Gen)** | Ninebot | Dash / ST-Link | NGFW Patcher | ✅ CFW Supported |
 | **Xiaomi 4 Lite (2nd Gen)** | LEQI | Julet 5-Pin M8 | Setup script / ST-Link | ⚠️ Advanced |
 
 
-### Xiaomi 6 Ultra via ST-Link (community release)
+### Xiaomi 6 Ultra and 6 Max via ST-Link (community release)
 
-Black Friday 2026 community release by ScooterTeam: 32 km/h, 1 km/h start speed, overspeed brake disabled. The 6 Ultra is not flashed over UART.
+Black Friday 2026 community release by ScooterTeam: 32 km/h, 1 km/h start speed, overspeed brake disabled. The 6 Ultra is not flashed over UART. A community tester reports that the 6 Max works with the same procedure ([video on TikTok](https://www.tiktok.com/@scooterteamofficial/video/7719260549359471874)). Not independently verified.
 
 1. Connect an ST-Link (SWD) to the pins labeled on the controller board (try 3.3V if 5V does not connect).
-2. Dump the full LKS32MC07x flash with the [ST-Link LKS32 guide](https://github.com/dnandha/stlink-lks32). Keep the dump as backup.
-3. Patch the dump with BWPatcher.
-4. Flash the patched file back the same way.
+2. Dump the full LKS32MC07x flash with the python dump command of the [ST-Link LKS32 guide](https://dnandha.github.io/stlink-lks32/) ([repository](https://github.com/dnandha/stlink-lks32)). Keep the dump as backup. Only the dump and flash commands for the LKS07 are needed, ignore the SN steps.
+3. Use the dump to create the patched firmware in the [BW Patcher web app](https://bw-patcher.streamlit.app/). BWPatcher detects 6 Max firmware as 6 Ultra because both are almost identical. The patches still apply and work (tester statement).
+4. Flash the patched file back with the python flash command of the same guide.
 
-Reported by testers: the 6 Ultra has no read protection. A read protection on 6 Pro and 6 Max was reported with openocd but is not proven, both stay unsupported. Not proven (caution): a user reports pyOCD errors `Get IDCODE error` and `Target not detected` on a 6 Ultra, the cause is unconfirmed. The web patcher of this repository has no 6 Ultra model yet. Details: Hardware Guide, tab "6 Ultra (ST-Link)".
+Further guide for both models: [wiki.bastelpichi.de/6ultra-6max](https://wiki.bastelpichi.de/6ultra-6max)
+
+Reported by testers: the 6 Ultra has no read protection. A read protection on the 6 Pro was reported with openocd but is not proven, the 6 Pro stays unsupported. The same report named the 6 Max, for which a tester has since reported a working procedure. Not proven (caution): a user reports pyOCD errors `Get IDCODE error` and `Target not detected` on a 6 Ultra, the cause is unconfirmed. The web patcher of this repository has no 6 Ultra or 6 Max model yet, use the BW Patcher web app linked above. Details: Hardware Guide, tab "6 Ultra / 6 Max (ST-Link)".
 
 ---
 

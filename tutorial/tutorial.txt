@@ -37,7 +37,7 @@ Trennen Sie den funfpoligen Stecker zwischen Lenker und Basis des Rollers.
 SCHRITT 4 HARDWARE VERBINDUNG
 
 Verbinden Sie Ihren Julet 5 Pin Stecker (M7 fur Brightway, M8 fur LEQI / 6er Serie - 1:1 identisch mit 5 Elite) mit dem UART Adapter. (connect.png)
-(Hinweis zur 6. Generation: 6 und 6 Lite konnen uber M8 geflasht werden, experimenteller Support im bw-patcher hinzugefugt. 6 Pro / Max werden derzeit nicht unterstutzt. Der 6 Ultra wird nicht uber UART geflasht, sondern per ST-Link (SWD): Flash des LKS32MC07x sichern, mit BWPatcher patchen, zuruckflashen. Siehe Hardware-Guide, Tab 6 Ultra (ST-Link).)
+(Hinweis zur 6. Generation: 6 und 6 Lite konnen uber M8 geflasht werden, experimenteller Support im bw-patcher hinzugefugt. 6 Pro wird derzeit nicht unterstutzt. Der 6 Ultra und der 6 Max werden nicht uber UART geflasht, sondern per ST-Link (SWD): Flash des LKS32MC07x sichern, mit BWPatcher patchen, zuruckflashen. Fur den 6 Max liegt ein Testerbericht vor, BWPatcher erkennt dessen Firmware als 6 Ultra. Siehe Hardware-Guide, Tab 6 Ultra / 6 Max (ST-Link), und https://wiki.bastelpichi.de/6ultra-6max.)
 Stecken Sie den UART Adapter in einen USB Port Ihres Computers. 
 Prufen Sie im Gerate Manager die Zuweisung des COM Ports. (manager.png)
 Installieren Sie bei Bedarf die erforderlichen Treiber manuell (FTDI).
