@@ -660,7 +660,7 @@ footer {
   <section class="hero">
     <div class="eyebrow">
       <span style="width: 6px; height: 6px; border-radius: 50%; background: var(--primary);"></span>
-      <?= e($tx[$lang]['badge_latest']) ?>: Xiaomi 6 Ultra - <?= $L('ST-Link Community-Release', 'ST-Link Community Release', 'wydanie społeczności przez ST-Link') ?>
+      <?= e($tx[$lang]['badge_latest']) ?>: Xiaomi 6 Ultra / 6 Max - <?= $L('ST-Link Community-Release', 'ST-Link Community Release', 'wydanie społeczności przez ST-Link') ?>
     </div>
     <h1><?= $tx[$lang]['title'] ?></h1>
     <p><?= e($tx[$lang]['subtitle']) ?></p>
@@ -674,8 +674,35 @@ footer {
 
   <div class="timeline">
 
-    <!-- RELEASE 2026-11-30: Xiaomi 6 Ultra via ST-Link -->
+    <!-- RELEASE 2026-12-15: Xiaomi 6 Max via ST-Link, guide links -->
     <article class="release-card featured">
+      <header class="release-header">
+        <div class="release-title-group">
+          <div class="release-title-row">
+            <span class="release-version"><?= $L('Xiaomi 6 Max per ST-Link und neue Anleitungen', 'Xiaomi 6 Max via ST-Link and new guides', 'Xiaomi 6 Max przez ST-Link i nowe instrukcje') ?></span>
+          </div>
+          <span class="release-date">ScooterTeam &amp; visoire · 2026-12-15</span>
+        </div>
+        <div class="release-links">
+          <a href="/xiaomi/hardware/" class="btn-gh"><?= $L('Hardware-Guide öffnen', 'Open Hardware Guide', 'Otwórz przewodnik sprzętowy') ?></a>
+          <a href="https://wiki.bastelpichi.de/6ultra-6max" target="_blank" rel="noopener" class="btn-gh">Wiki 6 Ultra / 6 Max ↗</a>
+          <a href="https://dnandha.github.io/stlink-lks32/" target="_blank" rel="noopener" class="btn-gh">stlink-lks32 ↗</a>
+        </div>
+      </header>
+      <div class="change-section">
+        <h3><span class="dot"></span><?= $L('Änderungen', 'Changes', 'Zmiany') ?></h3>
+        <ul class="change-list">
+          <li><strong>Xiaomi 6 Max:</strong> <?= $L('Laut einem Community-Tester funktioniert dasselbe ST-Link-Verfahren wie beim 6 Ultra (Video von ScooterTeam). Nicht unabhängig geprüft.', 'According to a community tester the same ST-Link procedure as for the 6 Ultra works (video by ScooterTeam). Not independently verified.', 'Według testera ze społeczności działa ta sama procedura ST-Link co w 6 Ultra (wideo ScooterTeam). Niezależnie niezweryfikowane.') ?></li>
+          <li><strong>BWPatcher:</strong> <?= $L('Die 6-Max-Firmware wird als 6 Ultra erkannt, weil beide fast identisch sind. Die Patches lassen sich laut Tester trotzdem anwenden und funktionieren.', 'The 6 Max firmware is detected as 6 Ultra because both are almost identical. According to the tester the patches still apply and work.', 'Firmware 6 Max jest rozpoznawane jako 6 Ultra, bo oba są prawie identyczne. Według testera modyfikacje mimo to się stosują i działają.') ?></li>
+          <li><strong><?= $L('Ablauf', 'Procedure', 'Przebieg') ?>:</strong> <?= $L('ST-Link anschließen, Dump mit dem Python-Befehl der ST-Link-LKS32-Anleitung erstellen, mit der BW-Patcher-Web-App patchen, mit dem Python-Flash-Befehl zurückschreiben. Nur die Dump- und Flash-Befehle für den LKS07 werden gebraucht, die SN-Schritte entfallen.', 'Connect the ST-Link, create the dump with the python command of the ST-Link LKS32 guide, patch it in the BW Patcher web app, write it back with the python flash command. Only the dump and flash commands for the LKS07 are needed, the SN steps are not.', 'Podłącz ST-Link, wykonaj zrzut poleceniem w pythonie z instrukcji ST-Link LKS32, zmodyfikuj go w aplikacji internetowej BW Patcher i wgraj poleceniem flash w pythonie. Potrzebne są tylko polecenia dump i flash dla LKS07, kroki SN odpadają.') ?></li>
+          <li><strong><?= $L('Hardware-Guide', 'Hardware Guide', 'Przewodnik sprzętowy') ?>:</strong> <?= $L('Tab umbenannt in "6 Ultra / 6 Max (ST-Link)". Neue Links: ST-Link-LKS32-Anleitung (Web), Wiki-Anleitung für 6 Ultra / 6 Max, 6-Max-Video. Der 6 Max steht in der Kompatibilitätsliste jetzt als ST-Link (SWD). Der 6 Pro bleibt nicht unterstützt.', 'Tab renamed to "6 Ultra / 6 Max (ST-Link)". New links: ST-Link LKS32 guide (web), wiki guide for 6 Ultra / 6 Max, 6 Max video. The compatibility list now shows the 6 Max as ST-Link (SWD). The 6 Pro stays unsupported.', 'Zakładka przemianowana na "6 Ultra / 6 Max (ST-Link)". Nowe linki: instrukcja ST-Link LKS32 (web), instrukcja wiki dla 6 Ultra / 6 Max, wideo 6 Max. Lista kompatybilności pokazuje 6 Max jako ST-Link (SWD). 6 Pro pozostaje nieobsługiwany.') ?></li>
+          <li><strong>Patcher:</strong> <?= $L('Hinweistext im Web-Patcher dieser Seite angepasst: Der 6 Pro bleibt nicht unterstützt, 6 Ultra und 6 Max verweisen auf den ST-Link-Tab.', 'Notice text in the web patcher of this site updated: the 6 Pro stays unsupported, 6 Ultra and 6 Max point to the ST-Link tab.', 'Zaktualizowano komunikat w web patcherze tej strony: 6 Pro pozostaje nieobsługiwany, 6 Ultra i 6 Max odsyłają do zakładki ST-Link.') ?></li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- RELEASE 2026-11-30: Xiaomi 6 Ultra via ST-Link -->
+    <article class="release-card">
       <header class="release-header">
         <div class="release-title-group">
           <div class="release-title-row">

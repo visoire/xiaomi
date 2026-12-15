@@ -43,3 +43,6 @@ desktop.ini
 *.sln
 *.swp
 *~
+
+# GitHub Pages build output
+_site/
